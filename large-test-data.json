@@ -1,0 +1,5515 @@
+{
+  "courses": [
+    {
+      "id": "PH101",
+      "name": "PH Course 1",
+      "enrolled": 49
+    },
+    {
+      "id": "HI302",
+      "name": "HI Course 2",
+      "enrolled": 55
+    },
+    {
+      "id": "EC403",
+      "name": "EC Course 3",
+      "enrolled": 59
+    },
+    {
+      "id": "ME404",
+      "name": "ME Course 4",
+      "enrolled": 50
+    },
+    {
+      "id": "EC305",
+      "name": "EC Course 5",
+      "enrolled": 52
+    },
+    {
+      "id": "PH306",
+      "name": "PH Course 6",
+      "enrolled": 60
+    },
+    {
+      "id": "HI307",
+      "name": "HI Course 7",
+      "enrolled": 47
+    },
+    {
+      "id": "PY408",
+      "name": "PY Course 8",
+      "enrolled": 58
+    },
+    {
+      "id": "PH409",
+      "name": "PH Course 9",
+      "enrolled": 62
+    },
+    {
+      "id": "EC210",
+      "name": "EC Course 10",
+      "enrolled": 52
+    },
+    {
+      "id": "MA311",
+      "name": "MA Course 11",
+      "enrolled": 44
+    },
+    {
+      "id": "PY312",
+      "name": "PY Course 12",
+      "enrolled": 64
+    },
+    {
+      "id": "PY413",
+      "name": "PY Course 13",
+      "enrolled": 54
+    },
+    {
+      "id": "EC114",
+      "name": "EC Course 14",
+      "enrolled": 51
+    },
+    {
+      "id": "EC415",
+      "name": "EC Course 15",
+      "enrolled": 54
+    },
+    {
+      "id": "EC316",
+      "name": "EC Course 16",
+      "enrolled": 48
+    },
+    {
+      "id": "MA417",
+      "name": "MA Course 17",
+      "enrolled": 59
+    },
+    {
+      "id": "CS418",
+      "name": "CS Course 18",
+      "enrolled": 41
+    },
+    {
+      "id": "HI219",
+      "name": "HI Course 19",
+      "enrolled": 59
+    },
+    {
+      "id": "EC220",
+      "name": "EC Course 20",
+      "enrolled": 48
+    },
+    {
+      "id": "ME221",
+      "name": "ME Course 21",
+      "enrolled": 43
+    },
+    {
+      "id": "HI122",
+      "name": "HI Course 22",
+      "enrolled": 53
+    },
+    {
+      "id": "CS423",
+      "name": "CS Course 23",
+      "enrolled": 70
+    },
+    {
+      "id": "HI224",
+      "name": "HI Course 24",
+      "enrolled": 43
+    },
+    {
+      "id": "EN225",
+      "name": "EN Course 25",
+      "enrolled": 57
+    },
+    {
+      "id": "CS326",
+      "name": "CS Course 26",
+      "enrolled": 52
+    },
+    {
+      "id": "CH227",
+      "name": "CH Course 27",
+      "enrolled": 41
+    },
+    {
+      "id": "CS328",
+      "name": "CS Course 28",
+      "enrolled": 54
+    },
+    {
+      "id": "CH429",
+      "name": "CH Course 29",
+      "enrolled": 52
+    },
+    {
+      "id": "ME430",
+      "name": "ME Course 30",
+      "enrolled": 47
+    },
+    {
+      "id": "HI131",
+      "name": "HI Course 31",
+      "enrolled": 45
+    },
+    {
+      "id": "EC232",
+      "name": "EC Course 32",
+      "enrolled": 51
+    },
+    {
+      "id": "PY433",
+      "name": "PY Course 33",
+      "enrolled": 55
+    },
+    {
+      "id": "HI234",
+      "name": "HI Course 34",
+      "enrolled": 45
+    },
+    {
+      "id": "EN335",
+      "name": "EN Course 35",
+      "enrolled": 50
+    },
+    {
+      "id": "EC336",
+      "name": "EC Course 36",
+      "enrolled": 48
+    },
+    {
+      "id": "EE237",
+      "name": "EE Course 37",
+      "enrolled": 37
+    },
+    {
+      "id": "MA238",
+      "name": "MA Course 38",
+      "enrolled": 41
+    },
+    {
+      "id": "PY339",
+      "name": "PY Course 39",
+      "enrolled": 50
+    },
+    {
+      "id": "CH240",
+      "name": "CH Course 40",
+      "enrolled": 48
+    },
+    {
+      "id": "EE241",
+      "name": "EE Course 41",
+      "enrolled": 40
+    },
+    {
+      "id": "PH142",
+      "name": "PH Course 42",
+      "enrolled": 40
+    },
+    {
+      "id": "ME343",
+      "name": "ME Course 43",
+      "enrolled": 56
+    },
+    {
+      "id": "HI144",
+      "name": "HI Course 44",
+      "enrolled": 40
+    },
+    {
+      "id": "EC245",
+      "name": "EC Course 45",
+      "enrolled": 46
+    },
+    {
+      "id": "EC246",
+      "name": "EC Course 46",
+      "enrolled": 52
+    },
+    {
+      "id": "HI447",
+      "name": "HI Course 47",
+      "enrolled": 54
+    },
+    {
+      "id": "PY348",
+      "name": "PY Course 48",
+      "enrolled": 39
+    },
+    {
+      "id": "PY249",
+      "name": "PY Course 49",
+      "enrolled": 46
+    },
+    {
+      "id": "PY450",
+      "name": "PY Course 50",
+      "enrolled": 54
+    }
+  ],
+  "rooms": [
+    {
+      "id": "R1",
+      "name": "Hall 1",
+      "capacity": 191
+    },
+    {
+      "id": "R2",
+      "name": "Hall 2",
+      "capacity": 252
+    },
+    {
+      "id": "R3",
+      "name": "Hall 3",
+      "capacity": 258
+    },
+    {
+      "id": "R4",
+      "name": "Hall 4",
+      "capacity": 214
+    },
+    {
+      "id": "R5",
+      "name": "Hall 5",
+      "capacity": 184
+    },
+    {
+      "id": "R6",
+      "name": "Room 1",
+      "capacity": 69
+    },
+    {
+      "id": "R7",
+      "name": "Room 2",
+      "capacity": 96
+    },
+    {
+      "id": "R8",
+      "name": "Room 3",
+      "capacity": 78
+    },
+    {
+      "id": "R9",
+      "name": "Room 4",
+      "capacity": 108
+    },
+    {
+      "id": "R10",
+      "name": "Room 5",
+      "capacity": 81
+    },
+    {
+      "id": "R11",
+      "name": "Room 6",
+      "capacity": 101
+    },
+    {
+      "id": "R12",
+      "name": "Room 7",
+      "capacity": 92
+    },
+    {
+      "id": "R13",
+      "name": "Room 8",
+      "capacity": 103
+    },
+    {
+      "id": "R14",
+      "name": "Room 9",
+      "capacity": 70
+    },
+    {
+      "id": "R15",
+      "name": "Room 10",
+      "capacity": 69
+    },
+    {
+      "id": "R16",
+      "name": "Room 11",
+      "capacity": 75
+    },
+    {
+      "id": "R17",
+      "name": "Room 12",
+      "capacity": 62
+    },
+    {
+      "id": "R18",
+      "name": "Room 13",
+      "capacity": 62
+    },
+    {
+      "id": "R19",
+      "name": "Room 14",
+      "capacity": 113
+    },
+    {
+      "id": "R20",
+      "name": "Room 15",
+      "capacity": 62
+    },
+    {
+      "id": "R21",
+      "name": "Lab 1",
+      "capacity": 50
+    },
+    {
+      "id": "R22",
+      "name": "Lab 2",
+      "capacity": 52
+    },
+    {
+      "id": "R23",
+      "name": "Lab 3",
+      "capacity": 37
+    },
+    {
+      "id": "R24",
+      "name": "Lab 4",
+      "capacity": 51
+    },
+    {
+      "id": "R25",
+      "name": "Lab 5",
+      "capacity": 55
+    },
+    {
+      "id": "R26",
+      "name": "Lab 6",
+      "capacity": 34
+    },
+    {
+      "id": "R27",
+      "name": "Lab 7",
+      "capacity": 50
+    },
+    {
+      "id": "R28",
+      "name": "Lab 8",
+      "capacity": 46
+    },
+    {
+      "id": "R29",
+      "name": "Lab 9",
+      "capacity": 60
+    },
+    {
+      "id": "R30",
+      "name": "Lab 10",
+      "capacity": 40
+    }
+  ],
+  "slots": [
+    {
+      "id": "S1",
+      "day": "Monday",
+      "period": "09:00-11:00",
+      "label": "Mon Morning"
+    },
+    {
+      "id": "S2",
+      "day": "Monday",
+      "period": "11:30-13:30",
+      "label": "Mon Midday"
+    },
+    {
+      "id": "S3",
+      "day": "Monday",
+      "period": "14:30-16:30",
+      "label": "Mon Afternoon"
+    },
+    {
+      "id": "S4",
+      "day": "Tuesday",
+      "period": "09:00-11:00",
+      "label": "Tue Morning"
+    },
+    {
+      "id": "S5",
+      "day": "Tuesday",
+      "period": "11:30-13:30",
+      "label": "Tue Midday"
+    },
+    {
+      "id": "S6",
+      "day": "Tuesday",
+      "period": "14:30-16:30",
+      "label": "Tue Afternoon"
+    },
+    {
+      "id": "S7",
+      "day": "Wednesday",
+      "period": "09:00-11:00",
+      "label": "Wed Morning"
+    },
+    {
+      "id": "S8",
+      "day": "Wednesday",
+      "period": "11:30-13:30",
+      "label": "Wed Midday"
+    },
+    {
+      "id": "S9",
+      "day": "Wednesday",
+      "period": "14:30-16:30",
+      "label": "Wed Afternoon"
+    },
+    {
+      "id": "S10",
+      "day": "Thursday",
+      "period": "09:00-11:00",
+      "label": "Thu Morning"
+    },
+    {
+      "id": "S11",
+      "day": "Thursday",
+      "period": "11:30-13:30",
+      "label": "Thu Midday"
+    },
+    {
+      "id": "S12",
+      "day": "Thursday",
+      "period": "14:30-16:30",
+      "label": "Thu Afternoon"
+    },
+    {
+      "id": "S13",
+      "day": "Friday",
+      "period": "09:00-11:00",
+      "label": "Fri Morning"
+    },
+    {
+      "id": "S14",
+      "day": "Friday",
+      "period": "11:30-13:30",
+      "label": "Fri Midday"
+    },
+    {
+      "id": "S15",
+      "day": "Friday",
+      "period": "14:30-16:30",
+      "label": "Fri Afternoon"
+    }
+  ],
+  "enrollments": [
+    {
+      "studentId": "STU001",
+      "courseIds": [
+        "EN225",
+        "PY312",
+        "PY408",
+        "HI302",
+        "EC114",
+        "HI234"
+      ]
+    },
+    {
+      "studentId": "STU002",
+      "courseIds": [
+        "EC114",
+        "PH142",
+        "HI122",
+        "CS328",
+        "MA417"
+      ]
+    },
+    {
+      "studentId": "STU003",
+      "courseIds": [
+        "CH240",
+        "PY339",
+        "PY450",
+        "MA311",
+        "HI219",
+        "EC210"
+      ]
+    },
+    {
+      "studentId": "STU004",
+      "courseIds": [
+        "PH101",
+        "PY339",
+        "HI447",
+        "CS423",
+        "EC114",
+        "CH429"
+      ]
+    },
+    {
+      "studentId": "STU005",
+      "courseIds": [
+        "PY408",
+        "CH227",
+        "EC246",
+        "PY348",
+        "CS418",
+        "CS326"
+      ]
+    },
+    {
+      "studentId": "STU006",
+      "courseIds": [
+        "CH429",
+        "PH306",
+        "CS326",
+        "EC210",
+        "MA311"
+      ]
+    },
+    {
+      "studentId": "STU007",
+      "courseIds": [
+        "EE237",
+        "EC232",
+        "HI307",
+        "EN225",
+        "HI144",
+        "CS418"
+      ]
+    },
+    {
+      "studentId": "STU008",
+      "courseIds": [
+        "CS423",
+        "HI224",
+        "EC245",
+        "CS328"
+      ]
+    },
+    {
+      "studentId": "STU009",
+      "courseIds": [
+        "EC210",
+        "ME430",
+        "EC415",
+        "EC232",
+        "ME404",
+        "CH429"
+      ]
+    },
+    {
+      "studentId": "STU010",
+      "courseIds": [
+        "HI307",
+        "ME343",
+        "CS326",
+        "PH142"
+      ]
+    },
+    {
+      "studentId": "STU011",
+      "courseIds": [
+        "EN335",
+        "PH101",
+        "PY450",
+        "HI131"
+      ]
+    },
+    {
+      "studentId": "STU012",
+      "courseIds": [
+        "PY408",
+        "CS423",
+        "PY312",
+        "CS326"
+      ]
+    },
+    {
+      "studentId": "STU013",
+      "courseIds": [
+        "HI131",
+        "EC114",
+        "PH306",
+        "EC305"
+      ]
+    },
+    {
+      "studentId": "STU014",
+      "courseIds": [
+        "HI447",
+        "EC246",
+        "PY249",
+        "PH409",
+        "PH142"
+      ]
+    },
+    {
+      "studentId": "STU015",
+      "courseIds": [
+        "PY312",
+        "EC114",
+        "EC316",
+        "PY413"
+      ]
+    },
+    {
+      "studentId": "STU016",
+      "courseIds": [
+        "PY348",
+        "MA311",
+        "HI144",
+        "ME221",
+        "ME404",
+        "MA417"
+      ]
+    },
+    {
+      "studentId": "STU017",
+      "courseIds": [
+        "CS423",
+        "ME430",
+        "PY450",
+        "EE237",
+        "PY348",
+        "PH142"
+      ]
+    },
+    {
+      "studentId": "STU018",
+      "courseIds": [
+        "HI224",
+        "EC245",
+        "CH227",
+        "PH101",
+        "EC220",
+        "EN225"
+      ]
+    },
+    {
+      "studentId": "STU019",
+      "courseIds": [
+        "MA238",
+        "EE237",
+        "PH101",
+        "CS418",
+        "EC114",
+        "EC403"
+      ]
+    },
+    {
+      "studentId": "STU020",
+      "courseIds": [
+        "HI122",
+        "EC220",
+        "ME430",
+        "CS423",
+        "PH101",
+        "HI307"
+      ]
+    },
+    {
+      "studentId": "STU021",
+      "courseIds": [
+        "CS326",
+        "EC232",
+        "PY408",
+        "HI307",
+        "PY249"
+      ]
+    },
+    {
+      "studentId": "STU022",
+      "courseIds": [
+        "EC403",
+        "CS328",
+        "ME221",
+        "PY408",
+        "PH142",
+        "ME430"
+      ]
+    },
+    {
+      "studentId": "STU023",
+      "courseIds": [
+        "HI302",
+        "HI144",
+        "PY408",
+        "EC114"
+      ]
+    },
+    {
+      "studentId": "STU024",
+      "courseIds": [
+        "HI131",
+        "MA417",
+        "CH429",
+        "ME343"
+      ]
+    },
+    {
+      "studentId": "STU025",
+      "courseIds": [
+        "HI234",
+        "PH142",
+        "MA311",
+        "PY408",
+        "HI122",
+        "EC415"
+      ]
+    },
+    {
+      "studentId": "STU026",
+      "courseIds": [
+        "EC220",
+        "CS328",
+        "EC415",
+        "PH409"
+      ]
+    },
+    {
+      "studentId": "STU027",
+      "courseIds": [
+        "HI219",
+        "PH306",
+        "EC210",
+        "EC305",
+        "MA417"
+      ]
+    },
+    {
+      "studentId": "STU028",
+      "courseIds": [
+        "EC415",
+        "PY348",
+        "EC403",
+        "EC114",
+        "PY408",
+        "EE237"
+      ]
+    },
+    {
+      "studentId": "STU029",
+      "courseIds": [
+        "CH429",
+        "PY433",
+        "HI144",
+        "CS418"
+      ]
+    },
+    {
+      "studentId": "STU030",
+      "courseIds": [
+        "EC246",
+        "PY339",
+        "PY249",
+        "CH240"
+      ]
+    },
+    {
+      "studentId": "STU031",
+      "courseIds": [
+        "ME430",
+        "HI219",
+        "EC114",
+        "CH240"
+      ]
+    },
+    {
+      "studentId": "STU032",
+      "courseIds": [
+        "EE241",
+        "CH227",
+        "EC220",
+        "EN225",
+        "ME343",
+        "CH240"
+      ]
+    },
+    {
+      "studentId": "STU033",
+      "courseIds": [
+        "CS418",
+        "HI447",
+        "CH240",
+        "HI302",
+        "EC232"
+      ]
+    },
+    {
+      "studentId": "STU034",
+      "courseIds": [
+        "PH101",
+        "PH306",
+        "CS418",
+        "EC114",
+        "PY312",
+        "PY433"
+      ]
+    },
+    {
+      "studentId": "STU035",
+      "courseIds": [
+        "CS423",
+        "CS418",
+        "HI234",
+        "CS326",
+        "EC220",
+        "EC415"
+      ]
+    },
+    {
+      "studentId": "STU036",
+      "courseIds": [
+        "HI122",
+        "EC305",
+        "PY433",
+        "HI219",
+        "ME343",
+        "CH429"
+      ]
+    },
+    {
+      "studentId": "STU037",
+      "courseIds": [
+        "CH429",
+        "ME221",
+        "CS423",
+        "EC316",
+        "HI131"
+      ]
+    },
+    {
+      "studentId": "STU038",
+      "courseIds": [
+        "PY312",
+        "PY339",
+        "EC305",
+        "PH101",
+        "CS418"
+      ]
+    },
+    {
+      "studentId": "STU039",
+      "courseIds": [
+        "EC220",
+        "PY413",
+        "HI219",
+        "PY312",
+        "HI224",
+        "EC336"
+      ]
+    },
+    {
+      "studentId": "STU040",
+      "courseIds": [
+        "EC403",
+        "MA238",
+        "HI219",
+        "HI122",
+        "EC210",
+        "HI447"
+      ]
+    },
+    {
+      "studentId": "STU041",
+      "courseIds": [
+        "PH409",
+        "HI224",
+        "PY408",
+        "EE237"
+      ]
+    },
+    {
+      "studentId": "STU042",
+      "courseIds": [
+        "ME221",
+        "PY249",
+        "MA417",
+        "HI447"
+      ]
+    },
+    {
+      "studentId": "STU043",
+      "courseIds": [
+        "EC246",
+        "EC415",
+        "EC336",
+        "EC245",
+        "ME404"
+      ]
+    },
+    {
+      "studentId": "STU044",
+      "courseIds": [
+        "EC246",
+        "PH101",
+        "CS328",
+        "EC415",
+        "PY450",
+        "PY312"
+      ]
+    },
+    {
+      "studentId": "STU045",
+      "courseIds": [
+        "HI122",
+        "HI131",
+        "EC246",
+        "PH101"
+      ]
+    },
+    {
+      "studentId": "STU046",
+      "courseIds": [
+        "CS423",
+        "EE241",
+        "PY413",
+        "PY249",
+        "MA238"
+      ]
+    },
+    {
+      "studentId": "STU047",
+      "courseIds": [
+        "PY433",
+        "PY249",
+        "PY339",
+        "CS423"
+      ]
+    },
+    {
+      "studentId": "STU048",
+      "courseIds": [
+        "EC415",
+        "EC245",
+        "HI122",
+        "CS326",
+        "CS328",
+        "PY348"
+      ]
+    },
+    {
+      "studentId": "STU049",
+      "courseIds": [
+        "PY312",
+        "ME430",
+        "HI302",
+        "PY413",
+        "HI447"
+      ]
+    },
+    {
+      "studentId": "STU050",
+      "courseIds": [
+        "HI224",
+        "PH409",
+        "EE241",
+        "ME343",
+        "EN225"
+      ]
+    },
+    {
+      "studentId": "STU051",
+      "courseIds": [
+        "EE237",
+        "MA417",
+        "CS418",
+        "ME404"
+      ]
+    },
+    {
+      "studentId": "STU052",
+      "courseIds": [
+        "EC232",
+        "HI447",
+        "PY312",
+        "PY348"
+      ]
+    },
+    {
+      "studentId": "STU053",
+      "courseIds": [
+        "CH429",
+        "EC246",
+        "HI131",
+        "PY249"
+      ]
+    },
+    {
+      "studentId": "STU054",
+      "courseIds": [
+        "CS326",
+        "ME343",
+        "CS423",
+        "HI234",
+        "CS328",
+        "PY413"
+      ]
+    },
+    {
+      "studentId": "STU055",
+      "courseIds": [
+        "EC114",
+        "PH409",
+        "HI144",
+        "CS328"
+      ]
+    },
+    {
+      "studentId": "STU056",
+      "courseIds": [
+        "HI219",
+        "HI224",
+        "MA238",
+        "HI307"
+      ]
+    },
+    {
+      "studentId": "STU057",
+      "courseIds": [
+        "HI144",
+        "HI219",
+        "EE241",
+        "CH240"
+      ]
+    },
+    {
+      "studentId": "STU058",
+      "courseIds": [
+        "EC403",
+        "PH101",
+        "PY433",
+        "EC316"
+      ]
+    },
+    {
+      "studentId": "STU059",
+      "courseIds": [
+        "HI131",
+        "HI302",
+        "CS418",
+        "PY408"
+      ]
+    },
+    {
+      "studentId": "STU060",
+      "courseIds": [
+        "ME404",
+        "EC403",
+        "CS423",
+        "HI219",
+        "EC246",
+        "PY249"
+      ]
+    },
+    {
+      "studentId": "STU061",
+      "courseIds": [
+        "HI447",
+        "HI224",
+        "ME343",
+        "EC305",
+        "PY413",
+        "PY312"
+      ]
+    },
+    {
+      "studentId": "STU062",
+      "courseIds": [
+        "HI122",
+        "EC245",
+        "HI302",
+        "EE237"
+      ]
+    },
+    {
+      "studentId": "STU063",
+      "courseIds": [
+        "HI447",
+        "CS328",
+        "CS423",
+        "PH142"
+      ]
+    },
+    {
+      "studentId": "STU064",
+      "courseIds": [
+        "PY408",
+        "EC245",
+        "PH101",
+        "EC220",
+        "ME343"
+      ]
+    },
+    {
+      "studentId": "STU065",
+      "courseIds": [
+        "EC114",
+        "EC245",
+        "EC316",
+        "EC220",
+        "EC305",
+        "PH306"
+      ]
+    },
+    {
+      "studentId": "STU066",
+      "courseIds": [
+        "EC305",
+        "CS423",
+        "PY433",
+        "PY249"
+      ]
+    },
+    {
+      "studentId": "STU067",
+      "courseIds": [
+        "PY249",
+        "ME221",
+        "PY348",
+        "CS328",
+        "EC305",
+        "HI307"
+      ]
+    },
+    {
+      "studentId": "STU068",
+      "courseIds": [
+        "EC220",
+        "MA238",
+        "MA417",
+        "EC305",
+        "EE237",
+        "PY339"
+      ]
+    },
+    {
+      "studentId": "STU069",
+      "courseIds": [
+        "CS423",
+        "EC210",
+        "EC245",
+        "ME221"
+      ]
+    },
+    {
+      "studentId": "STU070",
+      "courseIds": [
+        "MA417",
+        "PY339",
+        "MA311",
+        "EC246"
+      ]
+    },
+    {
+      "studentId": "STU071",
+      "courseIds": [
+        "EC336",
+        "EE237",
+        "PY312",
+        "CS326"
+      ]
+    },
+    {
+      "studentId": "STU072",
+      "courseIds": [
+        "EC336",
+        "EC403",
+        "EC232",
+        "EC114",
+        "ME221"
+      ]
+    },
+    {
+      "studentId": "STU073",
+      "courseIds": [
+        "HI307",
+        "EE237",
+        "EC403",
+        "CH227",
+        "EC316"
+      ]
+    },
+    {
+      "studentId": "STU074",
+      "courseIds": [
+        "CH429",
+        "EC245",
+        "HI219",
+        "HI302",
+        "EE237",
+        "PY312"
+      ]
+    },
+    {
+      "studentId": "STU075",
+      "courseIds": [
+        "PY433",
+        "HI122",
+        "PY450",
+        "EC305",
+        "EC336",
+        "CS418"
+      ]
+    },
+    {
+      "studentId": "STU076",
+      "courseIds": [
+        "EC246",
+        "PH142",
+        "EC210",
+        "HI234"
+      ]
+    },
+    {
+      "studentId": "STU077",
+      "courseIds": [
+        "EC114",
+        "CS423",
+        "PH409",
+        "PY433"
+      ]
+    },
+    {
+      "studentId": "STU078",
+      "courseIds": [
+        "ME221",
+        "EC245",
+        "EC232",
+        "HI219"
+      ]
+    },
+    {
+      "studentId": "STU079",
+      "courseIds": [
+        "PY450",
+        "PY413",
+        "EC415",
+        "HI122",
+        "CS423",
+        "ME343"
+      ]
+    },
+    {
+      "studentId": "STU080",
+      "courseIds": [
+        "EC403",
+        "HI131",
+        "PY408",
+        "EE237",
+        "HI122"
+      ]
+    },
+    {
+      "studentId": "STU081",
+      "courseIds": [
+        "CS328",
+        "CH227",
+        "HI307",
+        "EN225",
+        "HI302",
+        "EN335"
+      ]
+    },
+    {
+      "studentId": "STU082",
+      "courseIds": [
+        "HI302",
+        "EC415",
+        "EC220",
+        "HI219",
+        "EC305",
+        "CS326"
+      ]
+    },
+    {
+      "studentId": "STU083",
+      "courseIds": [
+        "ME430",
+        "HI307",
+        "EC246",
+        "EC403",
+        "PY450"
+      ]
+    },
+    {
+      "studentId": "STU084",
+      "courseIds": [
+        "ME343",
+        "HI219",
+        "EC305",
+        "EN335"
+      ]
+    },
+    {
+      "studentId": "STU085",
+      "courseIds": [
+        "EC316",
+        "CH240",
+        "CS328",
+        "MA238",
+        "HI302"
+      ]
+    },
+    {
+      "studentId": "STU086",
+      "courseIds": [
+        "EC210",
+        "MA311",
+        "EC245",
+        "ME404",
+        "HI234"
+      ]
+    },
+    {
+      "studentId": "STU087",
+      "courseIds": [
+        "PY312",
+        "PY450",
+        "PY433",
+        "EC415",
+        "HI447"
+      ]
+    },
+    {
+      "studentId": "STU088",
+      "courseIds": [
+        "HI302",
+        "PY312",
+        "HI122",
+        "PY450"
+      ]
+    },
+    {
+      "studentId": "STU089",
+      "courseIds": [
+        "PH409",
+        "EC245",
+        "PY450",
+        "CH227",
+        "CS423"
+      ]
+    },
+    {
+      "studentId": "STU090",
+      "courseIds": [
+        "MA238",
+        "EC415",
+        "PH142",
+        "HI302",
+        "PY413"
+      ]
+    },
+    {
+      "studentId": "STU091",
+      "courseIds": [
+        "PY249",
+        "EE237",
+        "MA311",
+        "HI219",
+        "EC316"
+      ]
+    },
+    {
+      "studentId": "STU092",
+      "courseIds": [
+        "PY413",
+        "EC220",
+        "EC245",
+        "EC403",
+        "EE237"
+      ]
+    },
+    {
+      "studentId": "STU093",
+      "courseIds": [
+        "PY413",
+        "EC220",
+        "MA238",
+        "CH429",
+        "HI122",
+        "PH101"
+      ]
+    },
+    {
+      "studentId": "STU094",
+      "courseIds": [
+        "CS418",
+        "PY312",
+        "HI122",
+        "EC305",
+        "CS423"
+      ]
+    },
+    {
+      "studentId": "STU095",
+      "courseIds": [
+        "PY339",
+        "PY312",
+        "PH306",
+        "PY413",
+        "CH240",
+        "EC246"
+      ]
+    },
+    {
+      "studentId": "STU096",
+      "courseIds": [
+        "PY339",
+        "ME343",
+        "HI122",
+        "PY433",
+        "EC220",
+        "HI447"
+      ]
+    },
+    {
+      "studentId": "STU097",
+      "courseIds": [
+        "MA417",
+        "EC210",
+        "PY413",
+        "CS423"
+      ]
+    },
+    {
+      "studentId": "STU098",
+      "courseIds": [
+        "EC210",
+        "CS423",
+        "PH409",
+        "EC220"
+      ]
+    },
+    {
+      "studentId": "STU099",
+      "courseIds": [
+        "EC403",
+        "HI144",
+        "PH306",
+        "PY339",
+        "PY433"
+      ]
+    },
+    {
+      "studentId": "STU100",
+      "courseIds": [
+        "CH227",
+        "CH429",
+        "PY339",
+        "PH306"
+      ]
+    },
+    {
+      "studentId": "STU101",
+      "courseIds": [
+        "EN225",
+        "EN335",
+        "EC220",
+        "CH429",
+        "EC246",
+        "HI131"
+      ]
+    },
+    {
+      "studentId": "STU102",
+      "courseIds": [
+        "EC246",
+        "PY433",
+        "CS328",
+        "HI447",
+        "EN335"
+      ]
+    },
+    {
+      "studentId": "STU103",
+      "courseIds": [
+        "CS423",
+        "EC245",
+        "PY408",
+        "PY413"
+      ]
+    },
+    {
+      "studentId": "STU104",
+      "courseIds": [
+        "PY433",
+        "EC245",
+        "PY312",
+        "HI219",
+        "HI122"
+      ]
+    },
+    {
+      "studentId": "STU105",
+      "courseIds": [
+        "PY348",
+        "CS328",
+        "CH240",
+        "HI122",
+        "PY433"
+      ]
+    },
+    {
+      "studentId": "STU106",
+      "courseIds": [
+        "HI131",
+        "PH306",
+        "PY413",
+        "EC336",
+        "ME343",
+        "EC415"
+      ]
+    },
+    {
+      "studentId": "STU107",
+      "courseIds": [
+        "CS328",
+        "EC210",
+        "PY433",
+        "ME221",
+        "PH142"
+      ]
+    },
+    {
+      "studentId": "STU108",
+      "courseIds": [
+        "PH142",
+        "EC305",
+        "MA238",
+        "HI234",
+        "EN225",
+        "EC403"
+      ]
+    },
+    {
+      "studentId": "STU109",
+      "courseIds": [
+        "EC245",
+        "EN225",
+        "PY450",
+        "CH227",
+        "PH409",
+        "EC114"
+      ]
+    },
+    {
+      "studentId": "STU110",
+      "courseIds": [
+        "MA417",
+        "PH142",
+        "HI219",
+        "EC245",
+        "CS423"
+      ]
+    },
+    {
+      "studentId": "STU111",
+      "courseIds": [
+        "HI447",
+        "PY312",
+        "HI234",
+        "EC246"
+      ]
+    },
+    {
+      "studentId": "STU112",
+      "courseIds": [
+        "EE237",
+        "CS326",
+        "EC232",
+        "EC403",
+        "ME404"
+      ]
+    },
+    {
+      "studentId": "STU113",
+      "courseIds": [
+        "CS423",
+        "HI447",
+        "PH101",
+        "EC305",
+        "EC316",
+        "MA311"
+      ]
+    },
+    {
+      "studentId": "STU114",
+      "courseIds": [
+        "CS328",
+        "EC316",
+        "HI219",
+        "HI234",
+        "PY413",
+        "EN335"
+      ]
+    },
+    {
+      "studentId": "STU115",
+      "courseIds": [
+        "CS328",
+        "CH429",
+        "CS423",
+        "PY339"
+      ]
+    },
+    {
+      "studentId": "STU116",
+      "courseIds": [
+        "HI122",
+        "PY348",
+        "HI131",
+        "PH101"
+      ]
+    },
+    {
+      "studentId": "STU117",
+      "courseIds": [
+        "MA417",
+        "CH240",
+        "PY339",
+        "ME343",
+        "EC232",
+        "CS328"
+      ]
+    },
+    {
+      "studentId": "STU118",
+      "courseIds": [
+        "PH409",
+        "PY339",
+        "EE237",
+        "EC305",
+        "EC232"
+      ]
+    },
+    {
+      "studentId": "STU119",
+      "courseIds": [
+        "MA417",
+        "PY249",
+        "EC336",
+        "EC403"
+      ]
+    },
+    {
+      "studentId": "STU120",
+      "courseIds": [
+        "PY450",
+        "HI219",
+        "ME404",
+        "ME430",
+        "PH101"
+      ]
+    },
+    {
+      "studentId": "STU121",
+      "courseIds": [
+        "PY249",
+        "HI302",
+        "CH240",
+        "EC403",
+        "ME343",
+        "ME430"
+      ]
+    },
+    {
+      "studentId": "STU122",
+      "courseIds": [
+        "ME404",
+        "PY433",
+        "EC305",
+        "PH306",
+        "PH409"
+      ]
+    },
+    {
+      "studentId": "STU123",
+      "courseIds": [
+        "ME343",
+        "CH429",
+        "PY312",
+        "EC403",
+        "PY433"
+      ]
+    },
+    {
+      "studentId": "STU124",
+      "courseIds": [
+        "EC336",
+        "MA417",
+        "EC316",
+        "PY348",
+        "PH409",
+        "ME221"
+      ]
+    },
+    {
+      "studentId": "STU125",
+      "courseIds": [
+        "ME343",
+        "EC305",
+        "PY408",
+        "EC210",
+        "PH142"
+      ]
+    },
+    {
+      "studentId": "STU126",
+      "courseIds": [
+        "CH227",
+        "HI302",
+        "EC415",
+        "EC245",
+        "HI131",
+        "HI144"
+      ]
+    },
+    {
+      "studentId": "STU127",
+      "courseIds": [
+        "PY450",
+        "PY408",
+        "PY413",
+        "PY312",
+        "MA417"
+      ]
+    },
+    {
+      "studentId": "STU128",
+      "courseIds": [
+        "PY450",
+        "PH101",
+        "HI224",
+        "HI131",
+        "HI307"
+      ]
+    },
+    {
+      "studentId": "STU129",
+      "courseIds": [
+        "HI234",
+        "EC316",
+        "CH429",
+        "EN225",
+        "CS423",
+        "CS418"
+      ]
+    },
+    {
+      "studentId": "STU130",
+      "courseIds": [
+        "HI122",
+        "ME430",
+        "EN225",
+        "CS328",
+        "HI447"
+      ]
+    },
+    {
+      "studentId": "STU131",
+      "courseIds": [
+        "EC403",
+        "HI234",
+        "CH227",
+        "PY408",
+        "PY433"
+      ]
+    },
+    {
+      "studentId": "STU132",
+      "courseIds": [
+        "MA417",
+        "EC336",
+        "EC232",
+        "EC220"
+      ]
+    },
+    {
+      "studentId": "STU133",
+      "courseIds": [
+        "CS423",
+        "EC305",
+        "HI307",
+        "PY312",
+        "PY413"
+      ]
+    },
+    {
+      "studentId": "STU134",
+      "courseIds": [
+        "PH409",
+        "HI219",
+        "PY413",
+        "ME430",
+        "CS326",
+        "PY408"
+      ]
+    },
+    {
+      "studentId": "STU135",
+      "courseIds": [
+        "CS423",
+        "EC316",
+        "CH429",
+        "PH409",
+        "HI302",
+        "PY433"
+      ]
+    },
+    {
+      "studentId": "STU136",
+      "courseIds": [
+        "PY450",
+        "EC114",
+        "HI302",
+        "CS328"
+      ]
+    },
+    {
+      "studentId": "STU137",
+      "courseIds": [
+        "PH101",
+        "CH240",
+        "ME404",
+        "PY408"
+      ]
+    },
+    {
+      "studentId": "STU138",
+      "courseIds": [
+        "EC114",
+        "PY339",
+        "PY433",
+        "EC316",
+        "PY413"
+      ]
+    },
+    {
+      "studentId": "STU139",
+      "courseIds": [
+        "EN335",
+        "EC232",
+        "HI219",
+        "MA417",
+        "ME430",
+        "CH429"
+      ]
+    },
+    {
+      "studentId": "STU140",
+      "courseIds": [
+        "CS423",
+        "EE237",
+        "ME404",
+        "PY339"
+      ]
+    },
+    {
+      "studentId": "STU141",
+      "courseIds": [
+        "PY312",
+        "HI131",
+        "PY249",
+        "PY433"
+      ]
+    },
+    {
+      "studentId": "STU142",
+      "courseIds": [
+        "EN335",
+        "EC114",
+        "MA238",
+        "PH306",
+        "EC232"
+      ]
+    },
+    {
+      "studentId": "STU143",
+      "courseIds": [
+        "ME343",
+        "EC232",
+        "EC114",
+        "HI122",
+        "PH409"
+      ]
+    },
+    {
+      "studentId": "STU144",
+      "courseIds": [
+        "HI144",
+        "EC316",
+        "PH409",
+        "PY433",
+        "EC403",
+        "PH306"
+      ]
+    },
+    {
+      "studentId": "STU145",
+      "courseIds": [
+        "CH227",
+        "HI219",
+        "PY433",
+        "EC220"
+      ]
+    },
+    {
+      "studentId": "STU146",
+      "courseIds": [
+        "HI219",
+        "CS326",
+        "CH227",
+        "ME404",
+        "PY433"
+      ]
+    },
+    {
+      "studentId": "STU147",
+      "courseIds": [
+        "EN225",
+        "ME343",
+        "EN335",
+        "CH429",
+        "PY312"
+      ]
+    },
+    {
+      "studentId": "STU148",
+      "courseIds": [
+        "ME221",
+        "EC415",
+        "EC232",
+        "PY408",
+        "PY433",
+        "PY312"
+      ]
+    },
+    {
+      "studentId": "STU149",
+      "courseIds": [
+        "EC415",
+        "EC245",
+        "ME221",
+        "EC246",
+        "EC336",
+        "PY348"
+      ]
+    },
+    {
+      "studentId": "STU150",
+      "courseIds": [
+        "PY339",
+        "ME343",
+        "PY249",
+        "EN225"
+      ]
+    },
+    {
+      "studentId": "STU151",
+      "courseIds": [
+        "EE241",
+        "CH240",
+        "EN225",
+        "PY312"
+      ]
+    },
+    {
+      "studentId": "STU152",
+      "courseIds": [
+        "PY408",
+        "PY339",
+        "HI122",
+        "EE241"
+      ]
+    },
+    {
+      "studentId": "STU153",
+      "courseIds": [
+        "MA311",
+        "EC336",
+        "CS326",
+        "PY413"
+      ]
+    },
+    {
+      "studentId": "STU154",
+      "courseIds": [
+        "EE241",
+        "EC415",
+        "EN335",
+        "EN225",
+        "EC210"
+      ]
+    },
+    {
+      "studentId": "STU155",
+      "courseIds": [
+        "CS423",
+        "HI307",
+        "CH227",
+        "PY433",
+        "EE241"
+      ]
+    },
+    {
+      "studentId": "STU156",
+      "courseIds": [
+        "MA311",
+        "CH240",
+        "EC210",
+        "EC316",
+        "EN335",
+        "EC220"
+      ]
+    },
+    {
+      "studentId": "STU157",
+      "courseIds": [
+        "CH240",
+        "PY249",
+        "CS326",
+        "EN335",
+        "MA417",
+        "ME430"
+      ]
+    },
+    {
+      "studentId": "STU158",
+      "courseIds": [
+        "PH409",
+        "PY450",
+        "EC305",
+        "HI307",
+        "CS418"
+      ]
+    },
+    {
+      "studentId": "STU159",
+      "courseIds": [
+        "CS326",
+        "PH409",
+        "EC336",
+        "EC415",
+        "CH240",
+        "PH101"
+      ]
+    },
+    {
+      "studentId": "STU160",
+      "courseIds": [
+        "HI131",
+        "MA311",
+        "EE241",
+        "EC403",
+        "CH240",
+        "CS326"
+      ]
+    },
+    {
+      "studentId": "STU161",
+      "courseIds": [
+        "EC415",
+        "EE241",
+        "MA311",
+        "PY433",
+        "EC210",
+        "PH142"
+      ]
+    },
+    {
+      "studentId": "STU162",
+      "courseIds": [
+        "PY312",
+        "PH409",
+        "EE241",
+        "CH227"
+      ]
+    },
+    {
+      "studentId": "STU163",
+      "courseIds": [
+        "PH409",
+        "PH142",
+        "ME343",
+        "CS326",
+        "HI224"
+      ]
+    },
+    {
+      "studentId": "STU164",
+      "courseIds": [
+        "ME430",
+        "HI219",
+        "MA417",
+        "EE241",
+        "HI447",
+        "EC114"
+      ]
+    },
+    {
+      "studentId": "STU165",
+      "courseIds": [
+        "HI447",
+        "CS326",
+        "HI144",
+        "PY249",
+        "ME404"
+      ]
+    },
+    {
+      "studentId": "STU166",
+      "courseIds": [
+        "HI144",
+        "CH429",
+        "PH409",
+        "ME430",
+        "HI122"
+      ]
+    },
+    {
+      "studentId": "STU167",
+      "courseIds": [
+        "HI131",
+        "HI144",
+        "PH142",
+        "EC246",
+        "HI122"
+      ]
+    },
+    {
+      "studentId": "STU168",
+      "courseIds": [
+        "EC415",
+        "PY408",
+        "HI307",
+        "PH306",
+        "HI234",
+        "HI144"
+      ]
+    },
+    {
+      "studentId": "STU169",
+      "courseIds": [
+        "EC232",
+        "EC246",
+        "MA238",
+        "ME343"
+      ]
+    },
+    {
+      "studentId": "STU170",
+      "courseIds": [
+        "EC220",
+        "HI144",
+        "EC316",
+        "PH142",
+        "CS328",
+        "EC415"
+      ]
+    },
+    {
+      "studentId": "STU171",
+      "courseIds": [
+        "MA311",
+        "CS326",
+        "PY408",
+        "HI219",
+        "PY450",
+        "EC305"
+      ]
+    },
+    {
+      "studentId": "STU172",
+      "courseIds": [
+        "EC415",
+        "PH101",
+        "PY348",
+        "PY408"
+      ]
+    },
+    {
+      "studentId": "STU173",
+      "courseIds": [
+        "EC210",
+        "HI122",
+        "PY408",
+        "PY433",
+        "EE241",
+        "EN335"
+      ]
+    },
+    {
+      "studentId": "STU174",
+      "courseIds": [
+        "EC336",
+        "ME430",
+        "PY339",
+        "PY249",
+        "PH142"
+      ]
+    },
+    {
+      "studentId": "STU175",
+      "courseIds": [
+        "EC245",
+        "EC316",
+        "PY413",
+        "EC415",
+        "PH409",
+        "HI302"
+      ]
+    },
+    {
+      "studentId": "STU176",
+      "courseIds": [
+        "PH409",
+        "CH429",
+        "CS423",
+        "HI302",
+        "HI144",
+        "PH101"
+      ]
+    },
+    {
+      "studentId": "STU177",
+      "courseIds": [
+        "EN225",
+        "EC246",
+        "CS328",
+        "CH429",
+        "PY249",
+        "MA311"
+      ]
+    },
+    {
+      "studentId": "STU178",
+      "courseIds": [
+        "EN335",
+        "PH101",
+        "EC220",
+        "CH240",
+        "EC210"
+      ]
+    },
+    {
+      "studentId": "STU179",
+      "courseIds": [
+        "CH227",
+        "HI447",
+        "CH429",
+        "PY312"
+      ]
+    },
+    {
+      "studentId": "STU180",
+      "courseIds": [
+        "MA417",
+        "EN335",
+        "MA238",
+        "ME430",
+        "PY348"
+      ]
+    },
+    {
+      "studentId": "STU181",
+      "courseIds": [
+        "HI144",
+        "EE241",
+        "PH306",
+        "CS423",
+        "PY450",
+        "HI122"
+      ]
+    },
+    {
+      "studentId": "STU182",
+      "courseIds": [
+        "PY312",
+        "EC316",
+        "CS423",
+        "EC210",
+        "EC114"
+      ]
+    },
+    {
+      "studentId": "STU183",
+      "courseIds": [
+        "PY433",
+        "ME343",
+        "EC316",
+        "PH142",
+        "HI131",
+        "EC232"
+      ]
+    },
+    {
+      "studentId": "STU184",
+      "courseIds": [
+        "ME343",
+        "EE241",
+        "EC316",
+        "PY339",
+        "EC305"
+      ]
+    },
+    {
+      "studentId": "STU185",
+      "courseIds": [
+        "PY249",
+        "HI307",
+        "HI144",
+        "HI122",
+        "PY312"
+      ]
+    },
+    {
+      "studentId": "STU186",
+      "courseIds": [
+        "CS423",
+        "HI302",
+        "EC246",
+        "PY450",
+        "EC210"
+      ]
+    },
+    {
+      "studentId": "STU187",
+      "courseIds": [
+        "CS418",
+        "ME430",
+        "PY312",
+        "EC316"
+      ]
+    },
+    {
+      "studentId": "STU188",
+      "courseIds": [
+        "PH142",
+        "PY413",
+        "HI307",
+        "HI219"
+      ]
+    },
+    {
+      "studentId": "STU189",
+      "courseIds": [
+        "PY348",
+        "EE237",
+        "PY433",
+        "MA417",
+        "EC305"
+      ]
+    },
+    {
+      "studentId": "STU190",
+      "courseIds": [
+        "HI234",
+        "HI219",
+        "PH409",
+        "EC245",
+        "CH227"
+      ]
+    },
+    {
+      "studentId": "STU191",
+      "courseIds": [
+        "CS418",
+        "PH142",
+        "EC232",
+        "ME221",
+        "EC114"
+      ]
+    },
+    {
+      "studentId": "STU192",
+      "courseIds": [
+        "EC210",
+        "PY433",
+        "EE241",
+        "HI122"
+      ]
+    },
+    {
+      "studentId": "STU193",
+      "courseIds": [
+        "EC232",
+        "EC336",
+        "PH306",
+        "EC415",
+        "HI234"
+      ]
+    },
+    {
+      "studentId": "STU194",
+      "courseIds": [
+        "HI219",
+        "CS328",
+        "EC246",
+        "MA311",
+        "MA238",
+        "ME221"
+      ]
+    },
+    {
+      "studentId": "STU195",
+      "courseIds": [
+        "HI302",
+        "EN335",
+        "EE241",
+        "ME221",
+        "CH429"
+      ]
+    },
+    {
+      "studentId": "STU196",
+      "courseIds": [
+        "CS326",
+        "PY433",
+        "EC316",
+        "CS328"
+      ]
+    },
+    {
+      "studentId": "STU197",
+      "courseIds": [
+        "HI302",
+        "HI131",
+        "EC210",
+        "EN225",
+        "PY413",
+        "ME430"
+      ]
+    },
+    {
+      "studentId": "STU198",
+      "courseIds": [
+        "CH429",
+        "EC336",
+        "HI144",
+        "PY450"
+      ]
+    },
+    {
+      "studentId": "STU199",
+      "courseIds": [
+        "MA238",
+        "EC210",
+        "HI131",
+        "EC415",
+        "HI224",
+        "PY433"
+      ]
+    },
+    {
+      "studentId": "STU200",
+      "courseIds": [
+        "EC232",
+        "PY413",
+        "HI302",
+        "PY408",
+        "HI131",
+        "CH429"
+      ]
+    },
+    {
+      "studentId": "STU201",
+      "courseIds": [
+        "EC336",
+        "HI224",
+        "PH409",
+        "CS328"
+      ]
+    },
+    {
+      "studentId": "STU202",
+      "courseIds": [
+        "EC210",
+        "ME343",
+        "PY408",
+        "HI447"
+      ]
+    },
+    {
+      "studentId": "STU203",
+      "courseIds": [
+        "EC415",
+        "PH142",
+        "HI144",
+        "HI122"
+      ]
+    },
+    {
+      "studentId": "STU204",
+      "courseIds": [
+        "EC305",
+        "PY413",
+        "HI122",
+        "PY433",
+        "EN225",
+        "HI131"
+      ]
+    },
+    {
+      "studentId": "STU205",
+      "courseIds": [
+        "EC114",
+        "PY348",
+        "EC305",
+        "ME404",
+        "EC220"
+      ]
+    },
+    {
+      "studentId": "STU206",
+      "courseIds": [
+        "CS326",
+        "HI219",
+        "CS423",
+        "HI224",
+        "HI131",
+        "EN335"
+      ]
+    },
+    {
+      "studentId": "STU207",
+      "courseIds": [
+        "HI447",
+        "EC114",
+        "EC415",
+        "EC232"
+      ]
+    },
+    {
+      "studentId": "STU208",
+      "courseIds": [
+        "PH409",
+        "EC245",
+        "PH306",
+        "EC403"
+      ]
+    },
+    {
+      "studentId": "STU209",
+      "courseIds": [
+        "PY312",
+        "EC210",
+        "PH409",
+        "EC232",
+        "PH101"
+      ]
+    },
+    {
+      "studentId": "STU210",
+      "courseIds": [
+        "HI144",
+        "CH429",
+        "MA311",
+        "EC245",
+        "EC316",
+        "ME404"
+      ]
+    },
+    {
+      "studentId": "STU211",
+      "courseIds": [
+        "CH227",
+        "PY408",
+        "PH306",
+        "PH409"
+      ]
+    },
+    {
+      "studentId": "STU212",
+      "courseIds": [
+        "ME343",
+        "EN225",
+        "HI144",
+        "CS326",
+        "PY408",
+        "HI131"
+      ]
+    },
+    {
+      "studentId": "STU213",
+      "courseIds": [
+        "HI302",
+        "EN335",
+        "PH306",
+        "PH101"
+      ]
+    },
+    {
+      "studentId": "STU214",
+      "courseIds": [
+        "PY339",
+        "HI219",
+        "EC403",
+        "CS326"
+      ]
+    },
+    {
+      "studentId": "STU215",
+      "courseIds": [
+        "EC220",
+        "MA417",
+        "PY413",
+        "EC336",
+        "HI307"
+      ]
+    },
+    {
+      "studentId": "STU216",
+      "courseIds": [
+        "EC415",
+        "CS418",
+        "EC316",
+        "CH429",
+        "CS423",
+        "EC232"
+      ]
+    },
+    {
+      "studentId": "STU217",
+      "courseIds": [
+        "HI447",
+        "PY450",
+        "HI224",
+        "HI131"
+      ]
+    },
+    {
+      "studentId": "STU218",
+      "courseIds": [
+        "HI144",
+        "PY312",
+        "HI234",
+        "CS418",
+        "CH429",
+        "ME430"
+      ]
+    },
+    {
+      "studentId": "STU219",
+      "courseIds": [
+        "EN225",
+        "ME404",
+        "PY312",
+        "MA417"
+      ]
+    },
+    {
+      "studentId": "STU220",
+      "courseIds": [
+        "PY433",
+        "PY413",
+        "EC220",
+        "PY339",
+        "EC305",
+        "ME430"
+      ]
+    },
+    {
+      "studentId": "STU221",
+      "courseIds": [
+        "CS423",
+        "HI234",
+        "PY408",
+        "MA417"
+      ]
+    },
+    {
+      "studentId": "STU222",
+      "courseIds": [
+        "ME430",
+        "EC336",
+        "HI144",
+        "EC232",
+        "CS326",
+        "EC415"
+      ]
+    },
+    {
+      "studentId": "STU223",
+      "courseIds": [
+        "EC232",
+        "EC403",
+        "PY408",
+        "CH227"
+      ]
+    },
+    {
+      "studentId": "STU224",
+      "courseIds": [
+        "EC246",
+        "MA417",
+        "EC415",
+        "PY450",
+        "PY312",
+        "ME430"
+      ]
+    },
+    {
+      "studentId": "STU225",
+      "courseIds": [
+        "HI144",
+        "EC210",
+        "PY413",
+        "CS423",
+        "HI219"
+      ]
+    },
+    {
+      "studentId": "STU226",
+      "courseIds": [
+        "EE237",
+        "ME221",
+        "EC232",
+        "EC114",
+        "HI307",
+        "PY339"
+      ]
+    },
+    {
+      "studentId": "STU227",
+      "courseIds": [
+        "HI219",
+        "MA417",
+        "HI302",
+        "ME221",
+        "PY408",
+        "HI447"
+      ]
+    },
+    {
+      "studentId": "STU228",
+      "courseIds": [
+        "PY433",
+        "PY408",
+        "MA311",
+        "EE237"
+      ]
+    },
+    {
+      "studentId": "STU229",
+      "courseIds": [
+        "CH429",
+        "HI307",
+        "EE241",
+        "EC245"
+      ]
+    },
+    {
+      "studentId": "STU230",
+      "courseIds": [
+        "EE241",
+        "PH409",
+        "HI307",
+        "MA311",
+        "PH306"
+      ]
+    },
+    {
+      "studentId": "STU231",
+      "courseIds": [
+        "MA417",
+        "HI219",
+        "PY249",
+        "EC232",
+        "EN225",
+        "PH101"
+      ]
+    },
+    {
+      "studentId": "STU232",
+      "courseIds": [
+        "CS328",
+        "EC336",
+        "EN225",
+        "PY433",
+        "HI447",
+        "EC316"
+      ]
+    },
+    {
+      "studentId": "STU233",
+      "courseIds": [
+        "EC336",
+        "PY433",
+        "EC415",
+        "EC246"
+      ]
+    },
+    {
+      "studentId": "STU234",
+      "courseIds": [
+        "EC245",
+        "MA417",
+        "HI122",
+        "PY408"
+      ]
+    },
+    {
+      "studentId": "STU235",
+      "courseIds": [
+        "PH306",
+        "EC220",
+        "HI302",
+        "PY450",
+        "EC210"
+      ]
+    },
+    {
+      "studentId": "STU236",
+      "courseIds": [
+        "HI219",
+        "EN335",
+        "CH227",
+        "EC220",
+        "EC336"
+      ]
+    },
+    {
+      "studentId": "STU237",
+      "courseIds": [
+        "HI219",
+        "EC403",
+        "MA238",
+        "EC220"
+      ]
+    },
+    {
+      "studentId": "STU238",
+      "courseIds": [
+        "CS423",
+        "HI219",
+        "PH306",
+        "ME343",
+        "HI234"
+      ]
+    },
+    {
+      "studentId": "STU239",
+      "courseIds": [
+        "HI219",
+        "HI447",
+        "ME404",
+        "HI224",
+        "CS326",
+        "MA417"
+      ]
+    },
+    {
+      "studentId": "STU240",
+      "courseIds": [
+        "EC246",
+        "PY413",
+        "PY312",
+        "ME430"
+      ]
+    },
+    {
+      "studentId": "STU241",
+      "courseIds": [
+        "EC232",
+        "EN335",
+        "MA238",
+        "EC403",
+        "EC305",
+        "HI307"
+      ]
+    },
+    {
+      "studentId": "STU242",
+      "courseIds": [
+        "EN225",
+        "HI219",
+        "EC316",
+        "EC403",
+        "CS328",
+        "HI224"
+      ]
+    },
+    {
+      "studentId": "STU243",
+      "courseIds": [
+        "MA238",
+        "EC245",
+        "EC415",
+        "HI131",
+        "EE237"
+      ]
+    },
+    {
+      "studentId": "STU244",
+      "courseIds": [
+        "ME404",
+        "HI122",
+        "ME343",
+        "HI307"
+      ]
+    },
+    {
+      "studentId": "STU245",
+      "courseIds": [
+        "PY433",
+        "PY348",
+        "PH409",
+        "EC245",
+        "EE241",
+        "EC246"
+      ]
+    },
+    {
+      "studentId": "STU246",
+      "courseIds": [
+        "EN225",
+        "PH306",
+        "EC114",
+        "MA417",
+        "EC246",
+        "HI224"
+      ]
+    },
+    {
+      "studentId": "STU247",
+      "courseIds": [
+        "CH227",
+        "MA238",
+        "PY312",
+        "ME221",
+        "PY433",
+        "HI224"
+      ]
+    },
+    {
+      "studentId": "STU248",
+      "courseIds": [
+        "PY249",
+        "CH227",
+        "HI302",
+        "HI234"
+      ]
+    },
+    {
+      "studentId": "STU249",
+      "courseIds": [
+        "PY249",
+        "CH240",
+        "HI234",
+        "HI224"
+      ]
+    },
+    {
+      "studentId": "STU250",
+      "courseIds": [
+        "EC246",
+        "PY433",
+        "HI447",
+        "PY413",
+        "PH409"
+      ]
+    },
+    {
+      "studentId": "STU251",
+      "courseIds": [
+        "ME404",
+        "HI234",
+        "EN225",
+        "PY339",
+        "PY249"
+      ]
+    },
+    {
+      "studentId": "STU252",
+      "courseIds": [
+        "HI224",
+        "CH227",
+        "EC220",
+        "PY249",
+        "PH306",
+        "HI219"
+      ]
+    },
+    {
+      "studentId": "STU253",
+      "courseIds": [
+        "PY433",
+        "EC245",
+        "PH306",
+        "CH240"
+      ]
+    },
+    {
+      "studentId": "STU254",
+      "courseIds": [
+        "EC232",
+        "EN225",
+        "EC210",
+        "HI224"
+      ]
+    },
+    {
+      "studentId": "STU255",
+      "courseIds": [
+        "CH429",
+        "PY312",
+        "EC305",
+        "PY413"
+      ]
+    },
+    {
+      "studentId": "STU256",
+      "courseIds": [
+        "HI219",
+        "PH409",
+        "EC415",
+        "CS418",
+        "CS423",
+        "ME404"
+      ]
+    },
+    {
+      "studentId": "STU257",
+      "courseIds": [
+        "CS418",
+        "EC336",
+        "HI219",
+        "ME404",
+        "PH409",
+        "CS328"
+      ]
+    },
+    {
+      "studentId": "STU258",
+      "courseIds": [
+        "EN335",
+        "MA311",
+        "EC305",
+        "EC232",
+        "CH240"
+      ]
+    },
+    {
+      "studentId": "STU259",
+      "courseIds": [
+        "HI302",
+        "PH409",
+        "PY312",
+        "EC210",
+        "MA417",
+        "EN335"
+      ]
+    },
+    {
+      "studentId": "STU260",
+      "courseIds": [
+        "EC336",
+        "EC305",
+        "EC403",
+        "PY249",
+        "PH142",
+        "CS423"
+      ]
+    },
+    {
+      "studentId": "STU261",
+      "courseIds": [
+        "CH227",
+        "ME343",
+        "EC336",
+        "CH240"
+      ]
+    },
+    {
+      "studentId": "STU262",
+      "courseIds": [
+        "HI307",
+        "MA417",
+        "EN225",
+        "ME430",
+        "HI302"
+      ]
+    },
+    {
+      "studentId": "STU263",
+      "courseIds": [
+        "PY249",
+        "CS326",
+        "PY348",
+        "EC232"
+      ]
+    },
+    {
+      "studentId": "STU264",
+      "courseIds": [
+        "HI302",
+        "ME343",
+        "EC114",
+        "PY339",
+        "EC232"
+      ]
+    },
+    {
+      "studentId": "STU265",
+      "courseIds": [
+        "EE241",
+        "CS328",
+        "MA311",
+        "PH409",
+        "HI219"
+      ]
+    },
+    {
+      "studentId": "STU266",
+      "courseIds": [
+        "MA417",
+        "EC246",
+        "PY348",
+        "ME404"
+      ]
+    },
+    {
+      "studentId": "STU267",
+      "courseIds": [
+        "EC210",
+        "CH240",
+        "PY348",
+        "CS418"
+      ]
+    },
+    {
+      "studentId": "STU268",
+      "courseIds": [
+        "ME343",
+        "EC403",
+        "EN335",
+        "HI307"
+      ]
+    },
+    {
+      "studentId": "STU269",
+      "courseIds": [
+        "EN335",
+        "CH240",
+        "PY413",
+        "HI234",
+        "EE237"
+      ]
+    },
+    {
+      "studentId": "STU270",
+      "courseIds": [
+        "EC403",
+        "HI307",
+        "ME404",
+        "CH429"
+      ]
+    },
+    {
+      "studentId": "STU271",
+      "courseIds": [
+        "PY408",
+        "HI144",
+        "HI234",
+        "EC210"
+      ]
+    },
+    {
+      "studentId": "STU272",
+      "courseIds": [
+        "HI131",
+        "MA311",
+        "PY339",
+        "PH409",
+        "EN335",
+        "EC305"
+      ]
+    },
+    {
+      "studentId": "STU273",
+      "courseIds": [
+        "EC336",
+        "PY339",
+        "CS326",
+        "ME343",
+        "ME404"
+      ]
+    },
+    {
+      "studentId": "STU274",
+      "courseIds": [
+        "PY433",
+        "HI307",
+        "MA311",
+        "HI447"
+      ]
+    },
+    {
+      "studentId": "STU275",
+      "courseIds": [
+        "EE237",
+        "EC245",
+        "EC246",
+        "HI219",
+        "EN225"
+      ]
+    },
+    {
+      "studentId": "STU276",
+      "courseIds": [
+        "PH306",
+        "EC114",
+        "PY348",
+        "EC316",
+        "HI447",
+        "MA311"
+      ]
+    },
+    {
+      "studentId": "STU277",
+      "courseIds": [
+        "CS423",
+        "EE241",
+        "PY348",
+        "CH429"
+      ]
+    },
+    {
+      "studentId": "STU278",
+      "courseIds": [
+        "ME221",
+        "HI234",
+        "EC246",
+        "MA238"
+      ]
+    },
+    {
+      "studentId": "STU279",
+      "courseIds": [
+        "MA417",
+        "EC220",
+        "EC232",
+        "MA311",
+        "CS326"
+      ]
+    },
+    {
+      "studentId": "STU280",
+      "courseIds": [
+        "PY413",
+        "ME404",
+        "PH306",
+        "PY312",
+        "MA417",
+        "PH409"
+      ]
+    },
+    {
+      "studentId": "STU281",
+      "courseIds": [
+        "PY450",
+        "PH306",
+        "EC305",
+        "EE241",
+        "HI302",
+        "CH240"
+      ]
+    },
+    {
+      "studentId": "STU282",
+      "courseIds": [
+        "HI224",
+        "ME343",
+        "MA238",
+        "CH240",
+        "EC403",
+        "PY312"
+      ]
+    },
+    {
+      "studentId": "STU283",
+      "courseIds": [
+        "HI122",
+        "EC210",
+        "EC305",
+        "CS326",
+        "PY413"
+      ]
+    },
+    {
+      "studentId": "STU284",
+      "courseIds": [
+        "EE237",
+        "HI302",
+        "ME221",
+        "CH429",
+        "MA238",
+        "HI122"
+      ]
+    },
+    {
+      "studentId": "STU285",
+      "courseIds": [
+        "PY433",
+        "CS418",
+        "HI224",
+        "MA238"
+      ]
+    },
+    {
+      "studentId": "STU286",
+      "courseIds": [
+        "CS328",
+        "HI302",
+        "PY413",
+        "PY312",
+        "PH306"
+      ]
+    },
+    {
+      "studentId": "STU287",
+      "courseIds": [
+        "EC114",
+        "EC403",
+        "PY312",
+        "EN225",
+        "PH409",
+        "PH306"
+      ]
+    },
+    {
+      "studentId": "STU288",
+      "courseIds": [
+        "EC305",
+        "PY450",
+        "CS418",
+        "MA311"
+      ]
+    },
+    {
+      "studentId": "STU289",
+      "courseIds": [
+        "EN225",
+        "ME404",
+        "EC232",
+        "MA311",
+        "PH142"
+      ]
+    },
+    {
+      "studentId": "STU290",
+      "courseIds": [
+        "CH240",
+        "MA417",
+        "CS328",
+        "PH306",
+        "CH429"
+      ]
+    },
+    {
+      "studentId": "STU291",
+      "courseIds": [
+        "PY413",
+        "ME343",
+        "PY408",
+        "PY249",
+        "HI447",
+        "HI144"
+      ]
+    },
+    {
+      "studentId": "STU292",
+      "courseIds": [
+        "PY348",
+        "PH142",
+        "EC316",
+        "ME343",
+        "EC245",
+        "EC415"
+      ]
+    },
+    {
+      "studentId": "STU293",
+      "courseIds": [
+        "CS418",
+        "EC220",
+        "PH101",
+        "EC415",
+        "HI302",
+        "HI219"
+      ]
+    },
+    {
+      "studentId": "STU294",
+      "courseIds": [
+        "HI122",
+        "PY312",
+        "CS326",
+        "CS328",
+        "HI447"
+      ]
+    },
+    {
+      "studentId": "STU295",
+      "courseIds": [
+        "EC220",
+        "CH227",
+        "PY312",
+        "EN335",
+        "CS423"
+      ]
+    },
+    {
+      "studentId": "STU296",
+      "courseIds": [
+        "CH240",
+        "EC232",
+        "HI219",
+        "ME343"
+      ]
+    },
+    {
+      "studentId": "STU297",
+      "courseIds": [
+        "HI131",
+        "CS423",
+        "EC305",
+        "ME221",
+        "PY413"
+      ]
+    },
+    {
+      "studentId": "STU298",
+      "courseIds": [
+        "EN335",
+        "MA417",
+        "CS423",
+        "HI447",
+        "HI234"
+      ]
+    },
+    {
+      "studentId": "STU299",
+      "courseIds": [
+        "PY408",
+        "ME404",
+        "EN335",
+        "ME221"
+      ]
+    },
+    {
+      "studentId": "STU300",
+      "courseIds": [
+        "HI307",
+        "HI144",
+        "ME404",
+        "EC305",
+        "PY450",
+        "CS326"
+      ]
+    },
+    {
+      "studentId": "STU301",
+      "courseIds": [
+        "PH409",
+        "CH227",
+        "HI307",
+        "CS328"
+      ]
+    },
+    {
+      "studentId": "STU302",
+      "courseIds": [
+        "PY408",
+        "PH409",
+        "EC336",
+        "EC232",
+        "EN225"
+      ]
+    },
+    {
+      "studentId": "STU303",
+      "courseIds": [
+        "PY312",
+        "PY450",
+        "EE237",
+        "EC415",
+        "PY348",
+        "EC245"
+      ]
+    },
+    {
+      "studentId": "STU304",
+      "courseIds": [
+        "HI234",
+        "HI122",
+        "EC246",
+        "PH306"
+      ]
+    },
+    {
+      "studentId": "STU305",
+      "courseIds": [
+        "EC114",
+        "CS418",
+        "PH409",
+        "ME404",
+        "PY312",
+        "ME343"
+      ]
+    },
+    {
+      "studentId": "STU306",
+      "courseIds": [
+        "PH306",
+        "CS328",
+        "HI447",
+        "ME430",
+        "PY339"
+      ]
+    },
+    {
+      "studentId": "STU307",
+      "courseIds": [
+        "PY339",
+        "CH429",
+        "EC336",
+        "EC316",
+        "PH409",
+        "CH227"
+      ]
+    },
+    {
+      "studentId": "STU308",
+      "courseIds": [
+        "PY413",
+        "EC403",
+        "ME430",
+        "EE241",
+        "PY450",
+        "PY433"
+      ]
+    },
+    {
+      "studentId": "STU309",
+      "courseIds": [
+        "MA311",
+        "MA417",
+        "EC220",
+        "CH429"
+      ]
+    },
+    {
+      "studentId": "STU310",
+      "courseIds": [
+        "ME430",
+        "CS326",
+        "PY339",
+        "PY450",
+        "EN225"
+      ]
+    },
+    {
+      "studentId": "STU311",
+      "courseIds": [
+        "ME404",
+        "PY312",
+        "EN225",
+        "EC403",
+        "PH101"
+      ]
+    },
+    {
+      "studentId": "STU312",
+      "courseIds": [
+        "PH306",
+        "PY408",
+        "HI131",
+        "ME404",
+        "HI447",
+        "PY249"
+      ]
+    },
+    {
+      "studentId": "STU313",
+      "courseIds": [
+        "PY312",
+        "PH306",
+        "HI224",
+        "HI307",
+        "ME430"
+      ]
+    },
+    {
+      "studentId": "STU314",
+      "courseIds": [
+        "CH240",
+        "PY413",
+        "EE237",
+        "HI447"
+      ]
+    },
+    {
+      "studentId": "STU315",
+      "courseIds": [
+        "EC114",
+        "PY408",
+        "EC210",
+        "HI219",
+        "EN335"
+      ]
+    },
+    {
+      "studentId": "STU316",
+      "courseIds": [
+        "EN335",
+        "HI224",
+        "PY408",
+        "HI302",
+        "CH429",
+        "ME221"
+      ]
+    },
+    {
+      "studentId": "STU317",
+      "courseIds": [
+        "PY312",
+        "ME404",
+        "HI447",
+        "PH409"
+      ]
+    },
+    {
+      "studentId": "STU318",
+      "courseIds": [
+        "HI302",
+        "MA238",
+        "EE241",
+        "PY408",
+        "ME221"
+      ]
+    },
+    {
+      "studentId": "STU319",
+      "courseIds": [
+        "EN335",
+        "EC114",
+        "HI144",
+        "CS423",
+        "EN225",
+        "ME404"
+      ]
+    },
+    {
+      "studentId": "STU320",
+      "courseIds": [
+        "ME343",
+        "EC210",
+        "PY408",
+        "CS423",
+        "HI302",
+        "PH101"
+      ]
+    },
+    {
+      "studentId": "STU321",
+      "courseIds": [
+        "EC246",
+        "ME221",
+        "EN225",
+        "EC220",
+        "PY348",
+        "EC403"
+      ]
+    },
+    {
+      "studentId": "STU322",
+      "courseIds": [
+        "CH240",
+        "CS423",
+        "HI131",
+        "ME343",
+        "EC220",
+        "EC210"
+      ]
+    },
+    {
+      "studentId": "STU323",
+      "courseIds": [
+        "MA238",
+        "PY339",
+        "ME221",
+        "PY312"
+      ]
+    },
+    {
+      "studentId": "STU324",
+      "courseIds": [
+        "EE237",
+        "EC114",
+        "HI234",
+        "MA238",
+        "CH240",
+        "PH101"
+      ]
+    },
+    {
+      "studentId": "STU325",
+      "courseIds": [
+        "PY408",
+        "ME221",
+        "EC220",
+        "CS423",
+        "PY348"
+      ]
+    },
+    {
+      "studentId": "STU326",
+      "courseIds": [
+        "EN225",
+        "PY348",
+        "PH101",
+        "EC210",
+        "CH240",
+        "HI302"
+      ]
+    },
+    {
+      "studentId": "STU327",
+      "courseIds": [
+        "EN335",
+        "EC305",
+        "EC415",
+        "PH101",
+        "PY249"
+      ]
+    },
+    {
+      "studentId": "STU328",
+      "courseIds": [
+        "PY408",
+        "HI224",
+        "PY312",
+        "CH227",
+        "EN225"
+      ]
+    },
+    {
+      "studentId": "STU329",
+      "courseIds": [
+        "EC336",
+        "EC114",
+        "MA311",
+        "EN225",
+        "PH306"
+      ]
+    },
+    {
+      "studentId": "STU330",
+      "courseIds": [
+        "EC305",
+        "CS326",
+        "ME404",
+        "CS423",
+        "EN335",
+        "CH227"
+      ]
+    },
+    {
+      "studentId": "STU331",
+      "courseIds": [
+        "ME343",
+        "MA311",
+        "PY348",
+        "HI219",
+        "HI447"
+      ]
+    },
+    {
+      "studentId": "STU332",
+      "courseIds": [
+        "CH429",
+        "ME404",
+        "CS328",
+        "EC415",
+        "HI144",
+        "CH240"
+      ]
+    },
+    {
+      "studentId": "STU333",
+      "courseIds": [
+        "EC245",
+        "PY413",
+        "EN225",
+        "MA417",
+        "CS418",
+        "PH409"
+      ]
+    },
+    {
+      "studentId": "STU334",
+      "courseIds": [
+        "EC415",
+        "PY348",
+        "CS418",
+        "EC305"
+      ]
+    },
+    {
+      "studentId": "STU335",
+      "courseIds": [
+        "PH101",
+        "HI307",
+        "EE241",
+        "HI144",
+        "PH306"
+      ]
+    },
+    {
+      "studentId": "STU336",
+      "courseIds": [
+        "ME430",
+        "PY249",
+        "HI122",
+        "MA238"
+      ]
+    },
+    {
+      "studentId": "STU337",
+      "courseIds": [
+        "EC245",
+        "CS328",
+        "MA238",
+        "HI219",
+        "EC403"
+      ]
+    },
+    {
+      "studentId": "STU338",
+      "courseIds": [
+        "PH306",
+        "EC403",
+        "MA417",
+        "HI122"
+      ]
+    },
+    {
+      "studentId": "STU339",
+      "courseIds": [
+        "PY312",
+        "EE241",
+        "HI234",
+        "CS423"
+      ]
+    },
+    {
+      "studentId": "STU340",
+      "courseIds": [
+        "EC232",
+        "EC210",
+        "PH409",
+        "EC114",
+        "ME221"
+      ]
+    },
+    {
+      "studentId": "STU341",
+      "courseIds": [
+        "PY450",
+        "EC305",
+        "MA238",
+        "CH227",
+        "MA417",
+        "ME221"
+      ]
+    },
+    {
+      "studentId": "STU342",
+      "courseIds": [
+        "PY413",
+        "CH429",
+        "EC316",
+        "ME221",
+        "PH409",
+        "EN335"
+      ]
+    },
+    {
+      "studentId": "STU343",
+      "courseIds": [
+        "CH240",
+        "PH101",
+        "HI144",
+        "PH409",
+        "PY312",
+        "CS328"
+      ]
+    },
+    {
+      "studentId": "STU344",
+      "courseIds": [
+        "ME404",
+        "HI144",
+        "HI224",
+        "HI307",
+        "PY413"
+      ]
+    },
+    {
+      "studentId": "STU345",
+      "courseIds": [
+        "MA417",
+        "MA238",
+        "EC336",
+        "EC232",
+        "PY450",
+        "PY312"
+      ]
+    },
+    {
+      "studentId": "STU346",
+      "courseIds": [
+        "PY312",
+        "HI447",
+        "CH227",
+        "HI307"
+      ]
+    },
+    {
+      "studentId": "STU347",
+      "courseIds": [
+        "EN335",
+        "EC210",
+        "HI307",
+        "EC415",
+        "PH101"
+      ]
+    },
+    {
+      "studentId": "STU348",
+      "courseIds": [
+        "EC210",
+        "MA238",
+        "EC403",
+        "PY450"
+      ]
+    },
+    {
+      "studentId": "STU349",
+      "courseIds": [
+        "PY408",
+        "EC114",
+        "CH429",
+        "CS328",
+        "ME430",
+        "EC210"
+      ]
+    },
+    {
+      "studentId": "STU350",
+      "courseIds": [
+        "HI224",
+        "EC220",
+        "PY312",
+        "PH101"
+      ]
+    },
+    {
+      "studentId": "STU351",
+      "courseIds": [
+        "EC220",
+        "EC114",
+        "HI122",
+        "HI302"
+      ]
+    },
+    {
+      "studentId": "STU352",
+      "courseIds": [
+        "EC316",
+        "EN225",
+        "HI224",
+        "HI447",
+        "ME221"
+      ]
+    },
+    {
+      "studentId": "STU353",
+      "courseIds": [
+        "CS418",
+        "EC316",
+        "CH227",
+        "EE237"
+      ]
+    },
+    {
+      "studentId": "STU354",
+      "courseIds": [
+        "CH240",
+        "CS328",
+        "EC403",
+        "CS423"
+      ]
+    },
+    {
+      "studentId": "STU355",
+      "courseIds": [
+        "CH429",
+        "EC316",
+        "EE237",
+        "MA417"
+      ]
+    },
+    {
+      "studentId": "STU356",
+      "courseIds": [
+        "HI302",
+        "HI131",
+        "EC246",
+        "MA311",
+        "EC245"
+      ]
+    },
+    {
+      "studentId": "STU357",
+      "courseIds": [
+        "EC220",
+        "MA417",
+        "HI234",
+        "CH429",
+        "CS326",
+        "HI131"
+      ]
+    },
+    {
+      "studentId": "STU358",
+      "courseIds": [
+        "MA311",
+        "PH142",
+        "HI302",
+        "EN335",
+        "EC316",
+        "ME343"
+      ]
+    },
+    {
+      "studentId": "STU359",
+      "courseIds": [
+        "HI234",
+        "PY433",
+        "EC415",
+        "ME430"
+      ]
+    },
+    {
+      "studentId": "STU360",
+      "courseIds": [
+        "CS418",
+        "EN225",
+        "PH142",
+        "PY450",
+        "HI307",
+        "PY339"
+      ]
+    },
+    {
+      "studentId": "STU361",
+      "courseIds": [
+        "EC114",
+        "EC232",
+        "EC403",
+        "EN335"
+      ]
+    },
+    {
+      "studentId": "STU362",
+      "courseIds": [
+        "CH227",
+        "MA311",
+        "EC220",
+        "PH306",
+        "PH409"
+      ]
+    },
+    {
+      "studentId": "STU363",
+      "courseIds": [
+        "PY339",
+        "EC114",
+        "CS326",
+        "PY348"
+      ]
+    },
+    {
+      "studentId": "STU364",
+      "courseIds": [
+        "HI447",
+        "EC403",
+        "PY348",
+        "CS418"
+      ]
+    },
+    {
+      "studentId": "STU365",
+      "courseIds": [
+        "PY433",
+        "EC336",
+        "HI122",
+        "CH240",
+        "ME221",
+        "HI224"
+      ]
+    },
+    {
+      "studentId": "STU366",
+      "courseIds": [
+        "EC210",
+        "EC220",
+        "CH429",
+        "HI131",
+        "PY450",
+        "EC232"
+      ]
+    },
+    {
+      "studentId": "STU367",
+      "courseIds": [
+        "EC336",
+        "HI234",
+        "CH240",
+        "PY433",
+        "EC114",
+        "EE241"
+      ]
+    },
+    {
+      "studentId": "STU368",
+      "courseIds": [
+        "EC245",
+        "HI122",
+        "EC305",
+        "CS423"
+      ]
+    },
+    {
+      "studentId": "STU369",
+      "courseIds": [
+        "EN225",
+        "HI302",
+        "ME404",
+        "PY433"
+      ]
+    },
+    {
+      "studentId": "STU370",
+      "courseIds": [
+        "EC210",
+        "PY348",
+        "MA311",
+        "CH429",
+        "PY450"
+      ]
+    },
+    {
+      "studentId": "STU371",
+      "courseIds": [
+        "MA417",
+        "PY339",
+        "PH409",
+        "HI234",
+        "CS326",
+        "EC403"
+      ]
+    },
+    {
+      "studentId": "STU372",
+      "courseIds": [
+        "HI224",
+        "HI307",
+        "EC246",
+        "PH101",
+        "HI122"
+      ]
+    },
+    {
+      "studentId": "STU373",
+      "courseIds": [
+        "CS423",
+        "MA417",
+        "EC403",
+        "EN335"
+      ]
+    },
+    {
+      "studentId": "STU374",
+      "courseIds": [
+        "CS418",
+        "CS423",
+        "PY450",
+        "ME430",
+        "EC403",
+        "PH142"
+      ]
+    },
+    {
+      "studentId": "STU375",
+      "courseIds": [
+        "HI302",
+        "MA417",
+        "PY339",
+        "EE241",
+        "HI447"
+      ]
+    },
+    {
+      "studentId": "STU376",
+      "courseIds": [
+        "PH306",
+        "EN335",
+        "EC403",
+        "ME221",
+        "CS418"
+      ]
+    },
+    {
+      "studentId": "STU377",
+      "courseIds": [
+        "PY249",
+        "CS418",
+        "MA311",
+        "MA238"
+      ]
+    },
+    {
+      "studentId": "STU378",
+      "courseIds": [
+        "ME430",
+        "PY408",
+        "CS423",
+        "PH306",
+        "EC336",
+        "PY450"
+      ]
+    },
+    {
+      "studentId": "STU379",
+      "courseIds": [
+        "HI219",
+        "PY450",
+        "MA417",
+        "EC210"
+      ]
+    },
+    {
+      "studentId": "STU380",
+      "courseIds": [
+        "HI447",
+        "EC246",
+        "HI122",
+        "PH142"
+      ]
+    },
+    {
+      "studentId": "STU381",
+      "courseIds": [
+        "EE237",
+        "HI447",
+        "PH409",
+        "PY348",
+        "PY413"
+      ]
+    },
+    {
+      "studentId": "STU382",
+      "courseIds": [
+        "CS326",
+        "HI302",
+        "PY249",
+        "EC245",
+        "ME221"
+      ]
+    },
+    {
+      "studentId": "STU383",
+      "courseIds": [
+        "CS423",
+        "HI447",
+        "PH306",
+        "ME221"
+      ]
+    },
+    {
+      "studentId": "STU384",
+      "courseIds": [
+        "PY249",
+        "CS423",
+        "HI302",
+        "ME430",
+        "EC210",
+        "ME343"
+      ]
+    },
+    {
+      "studentId": "STU385",
+      "courseIds": [
+        "ME404",
+        "EC220",
+        "EE237",
+        "PY408"
+      ]
+    },
+    {
+      "studentId": "STU386",
+      "courseIds": [
+        "HI131",
+        "EC246",
+        "HI224",
+        "EE241",
+        "HI307"
+      ]
+    },
+    {
+      "studentId": "STU387",
+      "courseIds": [
+        "EC403",
+        "CH429",
+        "CS326",
+        "EC336"
+      ]
+    },
+    {
+      "studentId": "STU388",
+      "courseIds": [
+        "MA238",
+        "PY339",
+        "EC246",
+        "HI131",
+        "PY348",
+        "EC305"
+      ]
+    },
+    {
+      "studentId": "STU389",
+      "courseIds": [
+        "CH227",
+        "CH240",
+        "CH429",
+        "PY249",
+        "ME430",
+        "HI219"
+      ]
+    },
+    {
+      "studentId": "STU390",
+      "courseIds": [
+        "EC316",
+        "EC403",
+        "CS418",
+        "CS423",
+        "EE237"
+      ]
+    },
+    {
+      "studentId": "STU391",
+      "courseIds": [
+        "ME404",
+        "HI219",
+        "EC232",
+        "HI122",
+        "EN335",
+        "EC305"
+      ]
+    },
+    {
+      "studentId": "STU392",
+      "courseIds": [
+        "EC220",
+        "PH101",
+        "EC246",
+        "CS328",
+        "CS418",
+        "HI224"
+      ]
+    },
+    {
+      "studentId": "STU393",
+      "courseIds": [
+        "PY312",
+        "PH142",
+        "CS423",
+        "EC114"
+      ]
+    },
+    {
+      "studentId": "STU394",
+      "courseIds": [
+        "EC246",
+        "ME404",
+        "EC403",
+        "PY249",
+        "MA417",
+        "PH409"
+      ]
+    },
+    {
+      "studentId": "STU395",
+      "courseIds": [
+        "HI144",
+        "ME404",
+        "PY339",
+        "EC114",
+        "CS326",
+        "MA238"
+      ]
+    },
+    {
+      "studentId": "STU396",
+      "courseIds": [
+        "EC316",
+        "PH306",
+        "HI144",
+        "EC246",
+        "EC336"
+      ]
+    },
+    {
+      "studentId": "STU397",
+      "courseIds": [
+        "PY408",
+        "ME343",
+        "HI302",
+        "ME221"
+      ]
+    },
+    {
+      "studentId": "STU398",
+      "courseIds": [
+        "PH101",
+        "HI307",
+        "ME430",
+        "EC114",
+        "CS423",
+        "EC415"
+      ]
+    },
+    {
+      "studentId": "STU399",
+      "courseIds": [
+        "EE237",
+        "HI144",
+        "HI219",
+        "EE241",
+        "EC316"
+      ]
+    },
+    {
+      "studentId": "STU400",
+      "courseIds": [
+        "EC415",
+        "PH306",
+        "MA311",
+        "ME221",
+        "PH142"
+      ]
+    },
+    {
+      "studentId": "STU401",
+      "courseIds": [
+        "EC220",
+        "ME404",
+        "CS326",
+        "PY339"
+      ]
+    },
+    {
+      "studentId": "STU402",
+      "courseIds": [
+        "EC210",
+        "EC316",
+        "EC232",
+        "EC305",
+        "PH409"
+      ]
+    },
+    {
+      "studentId": "STU403",
+      "courseIds": [
+        "HI234",
+        "PH409",
+        "PY413",
+        "EC114"
+      ]
+    },
+    {
+      "studentId": "STU404",
+      "courseIds": [
+        "EC415",
+        "PH306",
+        "PY312",
+        "PY413",
+        "HI447"
+      ]
+    },
+    {
+      "studentId": "STU405",
+      "courseIds": [
+        "EC246",
+        "HI307",
+        "PY450",
+        "ME404"
+      ]
+    },
+    {
+      "studentId": "STU406",
+      "courseIds": [
+        "EE241",
+        "PH306",
+        "EC316",
+        "EN225"
+      ]
+    },
+    {
+      "studentId": "STU407",
+      "courseIds": [
+        "HI131",
+        "EC220",
+        "EC210",
+        "ME404"
+      ]
+    },
+    {
+      "studentId": "STU408",
+      "courseIds": [
+        "EC403",
+        "HI234",
+        "CH240",
+        "MA417",
+        "HI219",
+        "ME404"
+      ]
+    },
+    {
+      "studentId": "STU409",
+      "courseIds": [
+        "EC336",
+        "HI234",
+        "HI122",
+        "MA417",
+        "EC305"
+      ]
+    },
+    {
+      "studentId": "STU410",
+      "courseIds": [
+        "HI224",
+        "EC220",
+        "MA311",
+        "PY312",
+        "ME343",
+        "PY433"
+      ]
+    },
+    {
+      "studentId": "STU411",
+      "courseIds": [
+        "ME343",
+        "EC246",
+        "PY450",
+        "PY249",
+        "EC336",
+        "HI219"
+      ]
+    },
+    {
+      "studentId": "STU412",
+      "courseIds": [
+        "MA311",
+        "PH101",
+        "EC246",
+        "EE241",
+        "EE237",
+        "PH409"
+      ]
+    },
+    {
+      "studentId": "STU413",
+      "courseIds": [
+        "HI219",
+        "EN225",
+        "MA238",
+        "CS423"
+      ]
+    },
+    {
+      "studentId": "STU414",
+      "courseIds": [
+        "PH409",
+        "ME221",
+        "CH227",
+        "HI131",
+        "HI224"
+      ]
+    },
+    {
+      "studentId": "STU415",
+      "courseIds": [
+        "CS326",
+        "PH409",
+        "EC232",
+        "MA311",
+        "EE241"
+      ]
+    },
+    {
+      "studentId": "STU416",
+      "courseIds": [
+        "PY339",
+        "ME404",
+        "PY413",
+        "HI302"
+      ]
+    },
+    {
+      "studentId": "STU417",
+      "courseIds": [
+        "EC220",
+        "HI302",
+        "MA238",
+        "PY348"
+      ]
+    },
+    {
+      "studentId": "STU418",
+      "courseIds": [
+        "CH240",
+        "PY312",
+        "PH101",
+        "MA417",
+        "MA238"
+      ]
+    },
+    {
+      "studentId": "STU419",
+      "courseIds": [
+        "CS326",
+        "EC245",
+        "EN335",
+        "PY348",
+        "PY433"
+      ]
+    },
+    {
+      "studentId": "STU420",
+      "courseIds": [
+        "EC305",
+        "HI131",
+        "HI234",
+        "PH142",
+        "HI219"
+      ]
+    },
+    {
+      "studentId": "STU421",
+      "courseIds": [
+        "MA311",
+        "PY408",
+        "PH306",
+        "EE241",
+        "CS326"
+      ]
+    },
+    {
+      "studentId": "STU422",
+      "courseIds": [
+        "PH142",
+        "PY339",
+        "EC232",
+        "CS423",
+        "CS328",
+        "PH101"
+      ]
+    },
+    {
+      "studentId": "STU423",
+      "courseIds": [
+        "EC210",
+        "PY312",
+        "PY339",
+        "PH306",
+        "EE237",
+        "EC305"
+      ]
+    },
+    {
+      "studentId": "STU424",
+      "courseIds": [
+        "EC415",
+        "PH306",
+        "PY339",
+        "PY408",
+        "EC245"
+      ]
+    },
+    {
+      "studentId": "STU425",
+      "courseIds": [
+        "EC210",
+        "PY408",
+        "HI307",
+        "PY339",
+        "EN225",
+        "EC246"
+      ]
+    },
+    {
+      "studentId": "STU426",
+      "courseIds": [
+        "ME343",
+        "EC245",
+        "CH240",
+        "EC316",
+        "PH101"
+      ]
+    },
+    {
+      "studentId": "STU427",
+      "courseIds": [
+        "HI447",
+        "CH227",
+        "HI219",
+        "CS326",
+        "PY312"
+      ]
+    },
+    {
+      "studentId": "STU428",
+      "courseIds": [
+        "CS418",
+        "EC246",
+        "HI447",
+        "EN225",
+        "EC336"
+      ]
+    },
+    {
+      "studentId": "STU429",
+      "courseIds": [
+        "ME343",
+        "CS418",
+        "EC210",
+        "PY450",
+        "PY348",
+        "HI234"
+      ]
+    },
+    {
+      "studentId": "STU430",
+      "courseIds": [
+        "PH142",
+        "EN335",
+        "HI144",
+        "MA311"
+      ]
+    },
+    {
+      "studentId": "STU431",
+      "courseIds": [
+        "PY348",
+        "CS328",
+        "EC220",
+        "HI302"
+      ]
+    },
+    {
+      "studentId": "STU432",
+      "courseIds": [
+        "EC316",
+        "HI302",
+        "HI224",
+        "PY433",
+        "EC415"
+      ]
+    },
+    {
+      "studentId": "STU433",
+      "courseIds": [
+        "HI447",
+        "EC316",
+        "PY249",
+        "CS328"
+      ]
+    },
+    {
+      "studentId": "STU434",
+      "courseIds": [
+        "CH227",
+        "EN335",
+        "MA417",
+        "HI122",
+        "EC403"
+      ]
+    },
+    {
+      "studentId": "STU435",
+      "courseIds": [
+        "ME430",
+        "CS423",
+        "PY413",
+        "HI234",
+        "PH306",
+        "EN225"
+      ]
+    },
+    {
+      "studentId": "STU436",
+      "courseIds": [
+        "CS418",
+        "EN225",
+        "EN335",
+        "PY249"
+      ]
+    },
+    {
+      "studentId": "STU437",
+      "courseIds": [
+        "EC316",
+        "PY450",
+        "PY249",
+        "PY408"
+      ]
+    },
+    {
+      "studentId": "STU438",
+      "courseIds": [
+        "HI307",
+        "PH306",
+        "PY339",
+        "PY249",
+        "EC245",
+        "CS328"
+      ]
+    },
+    {
+      "studentId": "STU439",
+      "courseIds": [
+        "EC403",
+        "PY312",
+        "PY408",
+        "CS423",
+        "HI302",
+        "HI447"
+      ]
+    },
+    {
+      "studentId": "STU440",
+      "courseIds": [
+        "EC415",
+        "PY450",
+        "EN225",
+        "EC246"
+      ]
+    },
+    {
+      "studentId": "STU441",
+      "courseIds": [
+        "EN335",
+        "EN225",
+        "EC114",
+        "PY450",
+        "CH227"
+      ]
+    },
+    {
+      "studentId": "STU442",
+      "courseIds": [
+        "EC220",
+        "HI234",
+        "EC114",
+        "PY433"
+      ]
+    },
+    {
+      "studentId": "STU443",
+      "courseIds": [
+        "MA311",
+        "EE241",
+        "CH429",
+        "EC232"
+      ]
+    },
+    {
+      "studentId": "STU444",
+      "courseIds": [
+        "CH227",
+        "EC403",
+        "EC336",
+        "CH429",
+        "PY450",
+        "HI122"
+      ]
+    },
+    {
+      "studentId": "STU445",
+      "courseIds": [
+        "CS423",
+        "EC403",
+        "EC114",
+        "EE241"
+      ]
+    },
+    {
+      "studentId": "STU446",
+      "courseIds": [
+        "CS328",
+        "HI307",
+        "EC316",
+        "EC336",
+        "CH240",
+        "EC210"
+      ]
+    },
+    {
+      "studentId": "STU447",
+      "courseIds": [
+        "MA238",
+        "PH101",
+        "PY249",
+        "CH227",
+        "EC415",
+        "EC305"
+      ]
+    },
+    {
+      "studentId": "STU448",
+      "courseIds": [
+        "EC245",
+        "PH306",
+        "PH142",
+        "EC403",
+        "HI122"
+      ]
+    },
+    {
+      "studentId": "STU449",
+      "courseIds": [
+        "CS418",
+        "HI144",
+        "HI234",
+        "HI224",
+        "EN335",
+        "MA238"
+      ]
+    },
+    {
+      "studentId": "STU450",
+      "courseIds": [
+        "HI219",
+        "EC246",
+        "ME343",
+        "HI224"
+      ]
+    },
+    {
+      "studentId": "STU451",
+      "courseIds": [
+        "PY433",
+        "PH101",
+        "ME430",
+        "PY413",
+        "EC316",
+        "CH240"
+      ]
+    },
+    {
+      "studentId": "STU452",
+      "courseIds": [
+        "HI234",
+        "EC210",
+        "HI307",
+        "PY339",
+        "EC336"
+      ]
+    },
+    {
+      "studentId": "STU453",
+      "courseIds": [
+        "CS326",
+        "MA417",
+        "PY413",
+        "CS328",
+        "EC336",
+        "PY339"
+      ]
+    },
+    {
+      "studentId": "STU454",
+      "courseIds": [
+        "PY408",
+        "HI234",
+        "PH101",
+        "HI219",
+        "EC403",
+        "PY450"
+      ]
+    },
+    {
+      "studentId": "STU455",
+      "courseIds": [
+        "EN335",
+        "EC220",
+        "HI234",
+        "EE241",
+        "ME430"
+      ]
+    },
+    {
+      "studentId": "STU456",
+      "courseIds": [
+        "HI131",
+        "CS423",
+        "PH306",
+        "PH409"
+      ]
+    },
+    {
+      "studentId": "STU457",
+      "courseIds": [
+        "CH429",
+        "PY450",
+        "EN225",
+        "PH409"
+      ]
+    },
+    {
+      "studentId": "STU458",
+      "courseIds": [
+        "PH142",
+        "PY408",
+        "HI122",
+        "EC246",
+        "EC316"
+      ]
+    },
+    {
+      "studentId": "STU459",
+      "courseIds": [
+        "PH142",
+        "EC403",
+        "HI224",
+        "CS423",
+        "PH409",
+        "CS328"
+      ]
+    },
+    {
+      "studentId": "STU460",
+      "courseIds": [
+        "HI122",
+        "PY450",
+        "ME343",
+        "MA238",
+        "EC114"
+      ]
+    },
+    {
+      "studentId": "STU461",
+      "courseIds": [
+        "PH306",
+        "EC336",
+        "PY413",
+        "PY408",
+        "HI144",
+        "EC305"
+      ]
+    },
+    {
+      "studentId": "STU462",
+      "courseIds": [
+        "PY450",
+        "HI447",
+        "CS328",
+        "PH409",
+        "EN225"
+      ]
+    },
+    {
+      "studentId": "STU463",
+      "courseIds": [
+        "HI224",
+        "HI302",
+        "HI131",
+        "EC415"
+      ]
+    },
+    {
+      "studentId": "STU464",
+      "courseIds": [
+        "CS326",
+        "EC336",
+        "CS418",
+        "ME343",
+        "PY348"
+      ]
+    },
+    {
+      "studentId": "STU465",
+      "courseIds": [
+        "EC232",
+        "HI131",
+        "EC336",
+        "PH306",
+        "CH227"
+      ]
+    },
+    {
+      "studentId": "STU466",
+      "courseIds": [
+        "HI302",
+        "PY249",
+        "PY339",
+        "ME404",
+        "HI219",
+        "ME430"
+      ]
+    },
+    {
+      "studentId": "STU467",
+      "courseIds": [
+        "PH409",
+        "MA417",
+        "HI447",
+        "PY348",
+        "CS328"
+      ]
+    },
+    {
+      "studentId": "STU468",
+      "courseIds": [
+        "MA417",
+        "PY408",
+        "EC232",
+        "PH101"
+      ]
+    },
+    {
+      "studentId": "STU469",
+      "courseIds": [
+        "CS326",
+        "EC316",
+        "HI224",
+        "ME221",
+        "EC245"
+      ]
+    },
+    {
+      "studentId": "STU470",
+      "courseIds": [
+        "EN335",
+        "CH429",
+        "PY450",
+        "ME430",
+        "CH240"
+      ]
+    },
+    {
+      "studentId": "STU471",
+      "courseIds": [
+        "PY339",
+        "EC305",
+        "EC246",
+        "HI307",
+        "PH306",
+        "HI234"
+      ]
+    },
+    {
+      "studentId": "STU472",
+      "courseIds": [
+        "PY408",
+        "HI131",
+        "MA417",
+        "ME343",
+        "EC114"
+      ]
+    },
+    {
+      "studentId": "STU473",
+      "courseIds": [
+        "EC415",
+        "MA417",
+        "EC336",
+        "EN225",
+        "PY450"
+      ]
+    },
+    {
+      "studentId": "STU474",
+      "courseIds": [
+        "HI144",
+        "PY450",
+        "EC403",
+        "EN225",
+        "HI447"
+      ]
+    },
+    {
+      "studentId": "STU475",
+      "courseIds": [
+        "PH142",
+        "PY339",
+        "EC114",
+        "PH306",
+        "MA311",
+        "CS423"
+      ]
+    },
+    {
+      "studentId": "STU476",
+      "courseIds": [
+        "ME430",
+        "MA311",
+        "CS328",
+        "CH240",
+        "ME221",
+        "EC305"
+      ]
+    },
+    {
+      "studentId": "STU477",
+      "courseIds": [
+        "PY249",
+        "EC336",
+        "HI447",
+        "PH142"
+      ]
+    },
+    {
+      "studentId": "STU478",
+      "courseIds": [
+        "HI447",
+        "PH101",
+        "EC246",
+        "EC336",
+        "HI131",
+        "EC232"
+      ]
+    },
+    {
+      "studentId": "STU479",
+      "courseIds": [
+        "ME343",
+        "EC210",
+        "PH409",
+        "ME404",
+        "CS326"
+      ]
+    },
+    {
+      "studentId": "STU480",
+      "courseIds": [
+        "HI131",
+        "ME404",
+        "HI122",
+        "CH429"
+      ]
+    },
+    {
+      "studentId": "STU481",
+      "courseIds": [
+        "CH227",
+        "HI122",
+        "EN335",
+        "PH306",
+        "EC245",
+        "ME221"
+      ]
+    },
+    {
+      "studentId": "STU482",
+      "courseIds": [
+        "HI307",
+        "EE241",
+        "ME343",
+        "CS326",
+        "HI302"
+      ]
+    },
+    {
+      "studentId": "STU483",
+      "courseIds": [
+        "MA417",
+        "HI224",
+        "PY433",
+        "PY413",
+        "ME221",
+        "CH429"
+      ]
+    },
+    {
+      "studentId": "STU484",
+      "courseIds": [
+        "ME343",
+        "MA311",
+        "CS328",
+        "HI447",
+        "EC415",
+        "EC232"
+      ]
+    },
+    {
+      "studentId": "STU485",
+      "courseIds": [
+        "HI144",
+        "PH101",
+        "EC403",
+        "EE237",
+        "EC415"
+      ]
+    },
+    {
+      "studentId": "STU486",
+      "courseIds": [
+        "ME430",
+        "CS328",
+        "PY413",
+        "EC403"
+      ]
+    },
+    {
+      "studentId": "STU487",
+      "courseIds": [
+        "CS423",
+        "EC232",
+        "CH240",
+        "CS328",
+        "PH306"
+      ]
+    },
+    {
+      "studentId": "STU488",
+      "courseIds": [
+        "MA238",
+        "CS418",
+        "EC210",
+        "EC245",
+        "ME343",
+        "HI131"
+      ]
+    },
+    {
+      "studentId": "STU489",
+      "courseIds": [
+        "PY339",
+        "CS326",
+        "HI447",
+        "EC245",
+        "HI307"
+      ]
+    },
+    {
+      "studentId": "STU490",
+      "courseIds": [
+        "HI302",
+        "PY249",
+        "PY413",
+        "CH240",
+        "HI122"
+      ]
+    },
+    {
+      "studentId": "STU491",
+      "courseIds": [
+        "EN225",
+        "PY413",
+        "EE241",
+        "PH306"
+      ]
+    },
+    {
+      "studentId": "STU492",
+      "courseIds": [
+        "PY312",
+        "EC305",
+        "HI122",
+        "MA417",
+        "HI307",
+        "EC316"
+      ]
+    },
+    {
+      "studentId": "STU493",
+      "courseIds": [
+        "PH306",
+        "PY249",
+        "EC246",
+        "EC232",
+        "HI131"
+      ]
+    },
+    {
+      "studentId": "STU494",
+      "courseIds": [
+        "EC336",
+        "ME430",
+        "EC415",
+        "ME343",
+        "EC403"
+      ]
+    },
+    {
+      "studentId": "STU495",
+      "courseIds": [
+        "EC245",
+        "HI302",
+        "ME404",
+        "ME221"
+      ]
+    },
+    {
+      "studentId": "STU496",
+      "courseIds": [
+        "MA238",
+        "PH101",
+        "PY450",
+        "HI307",
+        "EN225",
+        "EN335"
+      ]
+    },
+    {
+      "studentId": "STU497",
+      "courseIds": [
+        "HI224",
+        "CS328",
+        "CH240",
+        "PH101"
+      ]
+    },
+    {
+      "studentId": "STU498",
+      "courseIds": [
+        "HI224",
+        "EC415",
+        "EC114",
+        "PH142",
+        "PY450",
+        "CS326"
+      ]
+    },
+    {
+      "studentId": "STU499",
+      "courseIds": [
+        "EC246",
+        "CS423",
+        "HI234",
+        "ME430",
+        "EN225"
+      ]
+    },
+    {
+      "studentId": "STU500",
+      "courseIds": [
+        "ME343",
+        "ME430",
+        "EE237",
+        "HI234"
+      ]
+    }
+  ]
+}
